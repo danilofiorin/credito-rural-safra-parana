@@ -1,0 +1,98 @@
+table fato_producao
+	lineageTag: c7367c56-8e69-45c9-a719-d027746f40f9
+
+	column cod_ibge
+		dataType: string
+		lineageTag: 78852315-0464-4808-a5a0-2b651641b706
+		summarizeBy: none
+		sourceColumn: cod_ibge
+
+		annotation SummarizationSetBy = Automatic
+
+	column id_cultura
+		dataType: int64
+		formatString: 0
+		lineageTag: 037d9d85-51b7-4105-9c09-53681bdbc0cf
+		summarizeBy: none
+		sourceColumn: id_cultura
+
+		annotation SummarizationSetBy = Automatic
+
+	column ano_colheita
+		dataType: int64
+		formatString: 0
+		lineageTag: d33277c3-c965-4be6-ba2f-9a111d4f1236
+		summarizeBy: none
+		sourceColumn: ano_colheita
+
+		annotation SummarizationSetBy = Automatic
+
+	column area_plantada_ha
+		dataType: int64
+		formatString: 0
+		lineageTag: f8c4a307-89d7-44e5-91b8-39ce6d3aa4a2
+		summarizeBy: sum
+		sourceColumn: area_plantada_ha
+
+		annotation SummarizationSetBy = Automatic
+
+	column area_colhida_ha
+		dataType: int64
+		formatString: 0
+		lineageTag: 90d46b18-d906-4121-93ab-53102626a4f2
+		summarizeBy: sum
+		sourceColumn: area_colhida_ha
+
+		annotation SummarizationSetBy = Automatic
+
+	column producao_t
+		dataType: int64
+		formatString: 0
+		lineageTag: 0d171584-fd64-4442-ba72-14ba29e0fdd3
+		summarizeBy: sum
+		sourceColumn: producao_t
+
+		annotation SummarizationSetBy = Automatic
+
+	column rendimento_kg_ha
+		dataType: int64
+		formatString: 0
+		lineageTag: e064fa88-b461-46b1-adf4-bac877f36147
+		summarizeBy: sum
+		sourceColumn: rendimento_kg_ha
+
+		annotation SummarizationSetBy = Automatic
+
+	column valor_producao
+		dataType: int64
+		formatString: 0
+		lineageTag: f5e17faa-80b6-4b4f-9b50-67f2f3caacd6
+		summarizeBy: sum
+		sourceColumn: valor_producao
+
+		annotation SummarizationSetBy = Automatic
+
+	column valor_producao_real
+		dataType: double
+		lineageTag: d24edb5b-4fb8-4af7-9459-f6727ed9a72e
+		summarizeBy: sum
+		sourceColumn: valor_producao_real
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition fato_producao = m
+		mode: import
+		source =
+				let
+				    Fonte = Csv.Document(File.Contents("C:\Users\Danilo\Desktop\projeto bi #1\dados\tratados\fato_producao.csv"),[Delimiter=";", Columns=9, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    #"Cabeçalhos Promovidos" = Table.PromoteHeaders(Fonte, [PromoteAllScalars=true]),
+				    #"Tipo Alterado" = Table.TransformColumnTypes(#"Cabeçalhos Promovidos",{{"cod_ibge", type text}, {"id_cultura", Int64.Type}, {"ano_colheita", Int64.Type}, {"area_plantada_ha", Int64.Type}, {"area_colhida_ha", Int64.Type}, {"producao_t", Int64.Type}, {"rendimento_kg_ha", Int64.Type}, {"valor_producao", Int64.Type}, {"valor_producao_real", type number}})
+				in
+				    #"Tipo Alterado"
+
+	annotation PBI_NavigationStepName = Navegação
+
+	annotation PBI_ResultType = Table
+

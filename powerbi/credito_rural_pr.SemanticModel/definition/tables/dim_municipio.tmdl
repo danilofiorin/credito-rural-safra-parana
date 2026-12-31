@@ -1,0 +1,85 @@
+table dim_municipio
+	lineageTag: f747cdc0-1dda-4ebe-b240-30e26ec5a877
+
+	column cod_ibge
+		dataType: string
+		lineageTag: 6fdcc0fa-b37f-4e6a-9a7a-71103d8cb1aa
+		summarizeBy: none
+		sourceColumn: cod_ibge
+
+		annotation SummarizationSetBy = Automatic
+
+	column municipio
+		dataType: string
+		lineageTag: 48b09c50-a93c-4fce-ba06-f107aacfa5a8
+		summarizeBy: none
+		sourceColumn: municipio
+
+		annotation SummarizationSetBy = Automatic
+
+	column microrregiao
+		dataType: string
+		lineageTag: ec777f8f-69d9-43e1-b31f-0ecae9fcf624
+		summarizeBy: none
+		sourceColumn: microrregiao
+
+		annotation SummarizationSetBy = Automatic
+
+	column mesorregiao
+		dataType: string
+		lineageTag: 80d9f605-8421-47b8-8c87-ab28f12d8a4e
+		summarizeBy: none
+		sourceColumn: mesorregiao
+
+		annotation SummarizationSetBy = Automatic
+
+	column regiao_imediata
+		dataType: string
+		lineageTag: dde57d2b-bedc-40ed-aea0-bb320c3574d6
+		summarizeBy: none
+		sourceColumn: regiao_imediata
+
+		annotation SummarizationSetBy = Automatic
+
+	column regiao_intermediaria
+		dataType: string
+		lineageTag: fbca62ac-d58c-46bb-87f1-5cccbcd8ea39
+		summarizeBy: none
+		sourceColumn: regiao_intermediaria
+
+		annotation SummarizationSetBy = Automatic
+
+	column latitude
+		dataType: double
+		lineageTag: 3eb3265a-116d-4600-a0f1-5546b60e943c
+		summarizeBy: sum
+		sourceColumn: latitude
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column longitude
+		dataType: double
+		lineageTag: e85babfd-61e1-44f3-98ff-566f607c6151
+		summarizeBy: sum
+		sourceColumn: longitude
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition dim_municipio = m
+		mode: import
+		source =
+				let
+				    Fonte = Csv.Document(File.Contents("C:\Users\Danilo\Desktop\projeto bi #1\dados\tratados\dim_municipio.csv"),[Delimiter=";", Columns=8, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    #"Cabeçalhos Promovidos" = Table.PromoteHeaders(Fonte, [PromoteAllScalars=true]),
+				    #"Tipo Alterado" = Table.TransformColumnTypes(#"Cabeçalhos Promovidos",{{"cod_ibge", type text}, {"municipio", type text}, {"microrregiao", type text}, {"mesorregiao", type text}, {"regiao_imediata", type text}, {"regiao_intermediaria", type text}, {"latitude", type number}, {"longitude", type number}})
+				in
+				    #"Tipo Alterado"
+
+	annotation PBI_NavigationStepName = Navegação
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,52 @@
+table fato_lavouras_total
+	lineageTag: cfa74135-7772-482c-819f-a9d29a1310d1
+
+	column cod_ibge
+		dataType: string
+		lineageTag: 55936307-4050-44b3-bde9-49a876f47bd7
+		summarizeBy: none
+		sourceColumn: cod_ibge
+
+		annotation SummarizationSetBy = Automatic
+
+	column ano_colheita
+		dataType: int64
+		formatString: 0
+		lineageTag: 8d3fd761-2312-4342-a584-783a7f2eee0d
+		summarizeBy: none
+		sourceColumn: ano_colheita
+
+		annotation SummarizationSetBy = Automatic
+
+	column area_total_ha
+		dataType: int64
+		formatString: 0
+		lineageTag: 2c6c0959-3f54-4dc5-9bf5-2e8d20e2594f
+		summarizeBy: sum
+		sourceColumn: area_total_ha
+
+		annotation SummarizationSetBy = Automatic
+
+	column valor_total_lavouras
+		dataType: int64
+		formatString: 0
+		lineageTag: 8f5e1498-9185-4240-87f4-3842ca226311
+		summarizeBy: sum
+		sourceColumn: valor_total_lavouras
+
+		annotation SummarizationSetBy = Automatic
+
+	partition fato_lavouras_total = m
+		mode: import
+		source =
+				let
+				    Fonte = Csv.Document(File.Contents("C:\Users\Danilo\Desktop\projeto bi #1\dados\tratados\fato_lavouras_total.csv"),[Delimiter=";", Columns=4, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    #"Cabeçalhos Promovidos" = Table.PromoteHeaders(Fonte, [PromoteAllScalars=true]),
+				    #"Tipo Alterado" = Table.TransformColumnTypes(#"Cabeçalhos Promovidos",{{"cod_ibge", type text}, {"ano_colheita", Int64.Type}, {"area_total_ha", Int64.Type}, {"valor_total_lavouras", Int64.Type}})
+				in
+				    #"Tipo Alterado"
+
+	annotation PBI_NavigationStepName = Navegação
+
+	annotation PBI_ResultType = Table
+

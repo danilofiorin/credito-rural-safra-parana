@@ -1,0 +1,38 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
+  "name": "b5e23254b5c5522b9f96",
+  "position": {
+    "x": 32,
+    "y": 990,
+    "z": 22000,
+    "height": 76,
+    "width": 1856,
+    "tabOrder": 22000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Rendimento comparado com a média das 5 colheitas anteriores do próprio município. O crédito alongado só aparece onde há pelo menos 30 contratos com município divulgado. Fontes: Banco Central (Sicor) e IBGE (PAM).",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI",
+                      "fontSize": "12pt",
+                      "color": "#4B5563"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

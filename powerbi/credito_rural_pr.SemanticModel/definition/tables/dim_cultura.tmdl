@@ -1,0 +1,52 @@
+table dim_cultura
+	lineageTag: 48414e08-2aa4-4794-a5bf-c053932f1d99
+
+	column id_cultura
+		dataType: int64
+		formatString: 0
+		lineageTag: 81b762b9-2f6b-4c89-88cb-f824f54a33e1
+		summarizeBy: none
+		sourceColumn: id_cultura
+
+		annotation SummarizationSetBy = Automatic
+
+	column cultura
+		dataType: string
+		lineageTag: b11ae3de-f6cc-4793-aaea-a49b7216987d
+		summarizeBy: none
+		sourceColumn: cultura
+
+		annotation SummarizationSetBy = Automatic
+
+	column cod_sicor
+		dataType: int64
+		formatString: 0
+		lineageTag: ccc80d77-226b-488b-947b-0bc3fab2fc3d
+		summarizeBy: sum
+		sourceColumn: cod_sicor
+
+		annotation SummarizationSetBy = Automatic
+
+	column cod_pam
+		dataType: int64
+		formatString: 0
+		lineageTag: c05eb314-49fd-46cc-929f-2c66652a5164
+		summarizeBy: sum
+		sourceColumn: cod_pam
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_cultura = m
+		mode: import
+		source =
+				let
+				    Fonte = Csv.Document(File.Contents("C:\Users\Danilo\Desktop\projeto bi #1\dados\tratados\dim_cultura.csv"),[Delimiter=";", Columns=4, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    #"Cabeçalhos Promovidos" = Table.PromoteHeaders(Fonte, [PromoteAllScalars=true]),
+				    #"Tipo Alterado" = Table.TransformColumnTypes(#"Cabeçalhos Promovidos",{{"id_cultura", Int64.Type}, {"cultura", type text}, {"cod_sicor", Int64.Type}, {"cod_pam", Int64.Type}})
+				in
+				    #"Tipo Alterado"
+
+	annotation PBI_NavigationStepName = Navegação
+
+	annotation PBI_ResultType = Table
+

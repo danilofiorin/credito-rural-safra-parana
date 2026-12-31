@@ -1,0 +1,74 @@
+table dim_safra
+	lineageTag: 20564b33-a86e-4438-9d9d-a1c60799d123
+
+	column ano_colheita
+		dataType: int64
+		formatString: 0
+		lineageTag: 669e903d-3f51-4d10-8cab-6f28b59b596f
+		summarizeBy: none
+		sourceColumn: ano_colheita
+
+		annotation SummarizationSetBy = Automatic
+
+	column safra
+		dataType: string
+		lineageTag: d3df9045-1020-435e-a811-177de931dd36
+		summarizeBy: none
+		sourceColumn: safra
+
+		annotation SummarizationSetBy = Automatic
+
+	column custeio_completo
+		dataType: string
+		lineageTag: 8e51bb7f-0918-4cee-9c18-f48b920ee102
+		summarizeBy: none
+		sourceColumn: custeio_completo
+
+		annotation SummarizationSetBy = Automatic
+
+	column tem_producao
+		dataType: string
+		lineageTag: 2ce38b02-8246-4959-8266-19efb7609bce
+		summarizeBy: none
+		sourceColumn: tem_producao
+
+		annotation SummarizationSetBy = Automatic
+
+	column tem_area_financiada
+		dataType: string
+		lineageTag: 80133422-80db-4aa0-89d1-757841742836
+		summarizeBy: none
+		sourceColumn: tem_area_financiada
+
+		annotation SummarizationSetBy = Automatic
+
+	column comparavel
+		dataType: string
+		lineageTag: f1d356ed-7401-439a-9268-5ce9c7a114c5
+		summarizeBy: none
+		sourceColumn: comparavel
+
+		annotation SummarizationSetBy = Automatic
+
+	column tem_situacao
+		dataType: string
+		lineageTag: 070e05a3-75e5-44ca-9539-1bb5dc6880e1
+		summarizeBy: none
+		sourceColumn: tem_situacao
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_safra = m
+		mode: import
+		source =
+				let
+				    Fonte = Csv.Document(File.Contents("C:\Users\Danilo\Desktop\projeto bi #1\dados\tratados\dim_safra.csv"),[Delimiter=";", Columns=7, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    #"Cabeçalhos Promovidos" = Table.PromoteHeaders(Fonte, [PromoteAllScalars=true]),
+				    #"Tipo Alterado" = Table.TransformColumnTypes(#"Cabeçalhos Promovidos",{{"ano_colheita", Int64.Type}, {"safra", type text}, {"custeio_completo", type text}, {"tem_producao", type text}, {"tem_area_financiada", type text}, {"comparavel", type text}, {"tem_situacao", type text}})
+				in
+				    #"Tipo Alterado"
+
+	annotation PBI_NavigationStepName = Navegação
+
+	annotation PBI_ResultType = Table
+

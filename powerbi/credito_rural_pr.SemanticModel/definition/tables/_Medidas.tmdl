@@ -1,0 +1,155 @@
+table _Medidas
+	lineageTag: 3943dd18-1dd6-4046-b5ac-3a96f65f1672
+
+	/// Valor contratado de crédito de custeio, em reais da época
+	measure Custeio = SUM(fato_custeio[valor_custeio])
+		formatString: "R$"\ #,0;-"R$"\ #,0;"R$"\ #,0
+		lineageTag: f56a970e-2810-4cb0-9aa8-d0e6e7417d17
+
+		annotation PBI_FormatHint = {"currencyCulture":"pt-BR"}
+
+	/// Valor contratado de custeio corrigido pelo IPCA para dezembro de 2025
+	measure 'Custeio real' = SUM(fato_custeio[valor_custeio_real])
+		formatString: "R$"\ #,0;-"R$"\ #,0;"R$"\ #,0
+		lineageTag: ba6f89c9-9521-4724-897c-f681e61fc888
+
+		annotation PBI_FormatHint = {"currencyCulture":"pt-BR"}
+
+	/// Valor da produção de soja, milho e trigo (IBGE), em reais da época
+	measure 'Valor da produção' = SUM(fato_producao[valor_producao])
+		formatString: "R$"\ #,0;-"R$"\ #,0;"R$"\ #,0
+		lineageTag: 776a781a-d6bd-4570-b4a3-7a657687adbc
+
+		annotation PBI_FormatHint = {"currencyCulture":"pt-BR"}
+
+	/// Reais de custeio para cada R$ 100 de produção. Só nas colheitas de 2014 a 2025, que têm os dois dados completos
+	measure 'Crédito por R$ 100' = ```
+			
+			        100 * DIVIDE(
+			            CALCULATE([Custeio], dim_safra[comparavel] = "Sim"),
+			            CALCULATE([Valor da produção], dim_safra[comparavel] = "Sim")
+			        )
+			```
+		formatString: "R$"\ 0.0;-"R$"\ 0.0;"R$"\ 0.0
+		lineageTag: b50666d2-d72e-48c2-a1f3-bffa468b0f74
+
+		annotation PBI_FormatHint = {"currencyCulture":"pt-BR"}
+
+	/// Parte do custeio contratada sem Proagro e sem outro seguro
+	measure '% sem seguro' = ```
+			
+			        DIVIDE(CALCULATE([Custeio], dim_seguro[situacao_seguro] = "Sem seguro"), [Custeio])
+			```
+		formatString: 0.0%;-0.0%;0.0%
+		lineageTag: d768a67b-6c3c-4089-977f-88d2a0f75457
+
+	/// Produção total dividida pela área colhida total
+	measure 'Rendimento (kg/ha)' = ```
+			
+			        DIVIDE(SUM(fato_producao[producao_t]) * 1000, SUM(fato_producao[area_colhida_ha]))
+			```
+		formatString: #,0
+		lineageTag: afc3354c-875d-4481-b07b-b5c5de8e2a29
+
+	/// Parte do valor contratado que venceu e não foi paga em dia. Todos os contratos do estado
+	measure '% em atraso' = ```
+			
+			        DIVIDE(SUM(fato_situacao[valor_atraso]), SUM(fato_situacao[valor_contratado]))
+			```
+		formatString: 0.0%;-0.0%;0.0%
+		lineageTag: d2c8db2a-5268-41c2-8543-f0c6b269fbc5
+
+	/// Parte do valor contratado que foi prorrogada ou renegociada. Todos os contratos do estado
+	measure '% alongado' = ```
+			
+			        DIVIDE(SUM(fato_situacao[valor_alongado]), SUM(fato_situacao[valor_contratado]))
+			```
+		formatString: 0.0%;-0.0%;0.0%
+		lineageTag: 1bbbc4e7-32d5-48dc-8e1d-37a5e1fccb0e
+
+	/// Igual ao % alongado, só com os contratos em que o Banco Central divulga o município
+	measure '% alongado no município' = ```
+			
+			        DIVIDE(SUM(fato_situacao_municipio[valor_alongado]), SUM(fato_situacao_municipio[valor_contratado]))
+			```
+		formatString: 0.0%;-0.0%;0.0%
+		lineageTag: 1bad5216-1fa6-4930-8a2b-b59f714449a3
+
+	/// Atraso por faixa de queda no rendimento. Só contratos com município divulgado
+	measure '% em atraso por faixa' = ```
+			
+			        DIVIDE(SUM(vw_quebra_credito[valor_atraso]), SUM(vw_quebra_credito[valor_contratado]))
+			```
+		formatString: 0.0%;-0.0%;0.0%
+		lineageTag: fd688f01-6248-4eca-bd8e-2fd2a67c6303
+
+	/// Alongamento por faixa de queda no rendimento. Só contratos com município divulgado
+	measure '% alongado por faixa' = ```
+			
+			        DIVIDE(SUM(vw_quebra_credito[valor_alongado]), SUM(vw_quebra_credito[valor_contratado]))
+			```
+		formatString: 0.0%;-0.0%;0.0%
+		lineageTag: 2e5b14d3-39b1-49ce-88df-6a76aca847bb
+
+	/// Fatia de cada programa no custeio do mesmo recorte
+	measure '% do custeio' = DIVIDE([Custeio], CALCULATE([Custeio], REMOVEFILTERS(dim_programa)))
+		formatString: 0.0%;-0.0%;0.0%
+		lineageTag: 310d7842-63ec-55ef-afd9-de19675991db
+
+	/// Igual ao % alongado no município, escondendo onde há menos de 30 contratos
+	measure '% alongado no mapa' = IF(SUM(fato_situacao_municipio[contratos]) >= 30, [% alongado no município])
+		formatString: 0.0%;-0.0%;0.0%
+		lineageTag: 083375d9-a528-5f35-9348-86779be20bab
+
+	/// Quanto o rendimento da colheita escolhida ficou acima ou abaixo da média das 5 colheitas anteriores. Precisa de um município, uma cultura e uma colheita
+	measure 'Rendimento x média' =
+			VAR ano = SELECTEDVALUE(dim_safra[ano_colheita])
+			VAR atual = AVERAGE(fato_producao[rendimento_kg_ha])
+			VAR anteriores =
+			    TOPN(
+			        5,
+			        CALCULATETABLE(
+			            SUMMARIZE(fato_producao, fato_producao[ano_colheita], fato_producao[rendimento_kg_ha]),
+			            REMOVEFILTERS(dim_safra),
+			            dim_safra[ano_colheita] < ano
+			        ),
+			        fato_producao[ano_colheita], DESC
+			    )
+			VAR media = AVERAGEX(anteriores, fato_producao[rendimento_kg_ha])
+			RETURN
+			    IF(
+			        HASONEVALUE(dim_municipio[cod_ibge])
+			            && HASONEVALUE(dim_cultura[id_cultura])
+			            && NOT ISBLANK(atual)
+			            && COUNTROWS(anteriores) = 5,
+			        DIVIDE(atual, media) - 1
+			    )
+		formatString: +0%;-0%;0%
+		lineageTag: d8a5f1e6-5ae4-5511-9a67-0cc323908892
+
+	/// Nome que aparece no topo da página Município
+	measure 'Município selecionado' = SELECTEDVALUE(dim_municipio[municipio], "Paraná, todos os municípios")
+		lineageTag: b8ec6fc9-2de5-5997-bd55-e2640446e270
+
+	column 'Coluna 1'
+		dataType: string
+		isHidden
+		lineageTag: bfeb751f-5b43-4037-ae58-0ceb1a3f52bd
+		summarizeBy: none
+		sourceColumn: Coluna 1
+
+		annotation SummarizationSetBy = Automatic
+
+	partition _Medidas = m
+		mode: import
+		source =
+				let
+				    Fonte = Table.FromRows(Json.Document(Binary.Decompress(Binary.FromText("i44FAA==", BinaryEncoding.Base64), Compression.Deflate)), let _t = ((type nullable text) meta [Serialized.Text = true]) in type table [#"Coluna 1" = _t]),
+				    #"Tipo Alterado" = Table.TransformColumnTypes(Fonte,{{"Coluna 1", type text}})
+				in
+				    #"Tipo Alterado"
+
+	changedProperty = Name
+
+	annotation PBI_ResultType = Table
+

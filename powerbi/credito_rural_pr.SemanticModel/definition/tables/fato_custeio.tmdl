@@ -1,0 +1,107 @@
+table fato_custeio
+	lineageTag: 9b55606f-bba5-47d3-b595-4872e31387c8
+
+	column cod_ibge
+		dataType: string
+		lineageTag: c73d6bb6-3f11-4454-85b9-6958d026ea7e
+		summarizeBy: none
+		sourceColumn: cod_ibge
+
+		annotation SummarizationSetBy = Automatic
+
+	column id_cultura
+		dataType: int64
+		formatString: 0
+		lineageTag: 7de6dedb-8836-4dab-9bd6-02d064aa9e89
+		summarizeBy: none
+		sourceColumn: id_cultura
+
+		annotation SummarizationSetBy = Automatic
+
+	column data_contrato
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 4d28d941-fb96-40d5-a526-954017c1f91e
+		summarizeBy: none
+		sourceColumn: data_contrato
+
+		variation Variação
+			isDefault
+			relationship: bb6ddbc3-442a-4afb-9d46-ed8daad31d9d
+			defaultHierarchy: LocalDateTable_40cdc972-2d2f-4817-b3af-853636685155.'Hierarquia de datas'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column ano_colheita
+		dataType: int64
+		formatString: 0
+		lineageTag: a84e4dbe-a193-4775-9ea8-a7cd61008465
+		summarizeBy: none
+		sourceColumn: ano_colheita
+
+		annotation SummarizationSetBy = Automatic
+
+	column cd_programa
+		dataType: int64
+		formatString: 0
+		lineageTag: 17d393f2-5d29-422f-8466-d99a9a6594b5
+		summarizeBy: none
+		sourceColumn: cd_programa
+
+		annotation SummarizationSetBy = Automatic
+
+	column cd_seguro
+		dataType: int64
+		formatString: 0
+		lineageTag: 623bcc01-6c71-419c-bb7f-877f7c1ec2ed
+		summarizeBy: none
+		sourceColumn: cd_seguro
+
+		annotation SummarizationSetBy = Automatic
+
+	column valor_custeio
+		dataType: double
+		lineageTag: db2b7657-d66c-4e17-90ed-15ac8fb5f8c7
+		summarizeBy: sum
+		sourceColumn: valor_custeio
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column valor_custeio_real
+		dataType: double
+		lineageTag: 86228f6a-3503-419f-b30a-110e0697d434
+		summarizeBy: sum
+		sourceColumn: valor_custeio_real
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column area_financiada_ha
+		dataType: double
+		lineageTag: 482c6256-1c10-4042-86bc-0e1f7efa205b
+		summarizeBy: sum
+		sourceColumn: area_financiada_ha
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition fato_custeio = m
+		mode: import
+		source =
+				let
+				    Fonte = Csv.Document(File.Contents("C:\Users\Danilo\Desktop\projeto bi #1\dados\tratados\fato_custeio.csv"),[Delimiter=";", Columns=9, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    #"Cabeçalhos Promovidos" = Table.PromoteHeaders(Fonte, [PromoteAllScalars=true]),
+				    #"Tipo Alterado" = Table.TransformColumnTypes(#"Cabeçalhos Promovidos",{{"cod_ibge", type text}, {"id_cultura", Int64.Type}, {"data_contrato", type date}, {"ano_colheita", Int64.Type}, {"cd_programa", Int64.Type}, {"cd_seguro", Int64.Type}, {"valor_custeio", type number}, {"valor_custeio_real", type number}, {"area_financiada_ha", type number}})
+				in
+				    #"Tipo Alterado"
+
+	annotation PBI_NavigationStepName = Navegação
+
+	annotation PBI_ResultType = Table
+

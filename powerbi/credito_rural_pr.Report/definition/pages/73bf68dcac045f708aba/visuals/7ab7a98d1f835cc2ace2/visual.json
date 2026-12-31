@@ -1,0 +1,38 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
+  "name": "7ab7a98d1f835cc2ace2",
+  "position": {
+    "x": 32,
+    "y": 990,
+    "z": 18000,
+    "height": 76,
+    "width": 1856,
+    "tabOrder": 18000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "O ano é o da colheita, não o do contrato. As colheitas de 2013 e 2027 ficam de fora porque estão incompletas. Fontes: Banco Central (Matriz de Dados do Crédito Rural) e IBGE (PAM e IPCA).",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI",
+                      "fontSize": "12pt",
+                      "color": "#4B5563"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

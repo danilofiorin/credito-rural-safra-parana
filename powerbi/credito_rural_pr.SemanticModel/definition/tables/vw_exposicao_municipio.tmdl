@@ -1,0 +1,84 @@
+table vw_exposicao_municipio
+	lineageTag: 38941b6d-f52f-4783-89e1-11191ee25185
+
+	column cod_ibge
+		dataType: string
+		lineageTag: 013885c5-63f8-4720-b7d7-f9112aea3787
+		summarizeBy: none
+		sourceColumn: cod_ibge
+
+		annotation SummarizationSetBy = Automatic
+
+	column custeio_medio_mi
+		dataType: double
+		lineageTag: 15fcaf9c-79ff-4825-91be-9e509696dfc0
+		summarizeBy: sum
+		sourceColumn: custeio_medio_mi
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column credito_por_100
+		dataType: double
+		lineageTag: 104d3a9f-7594-424e-ace5-c8f3765017f3
+		summarizeBy: sum
+		sourceColumn: credito_por_100
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column crescimento_relativo
+		dataType: double
+		lineageTag: 86843b0d-fb15-462d-81bb-1b85bbcb8b2b
+		summarizeBy: sum
+		sourceColumn: crescimento_relativo
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column quebras_soja
+		dataType: int64
+		formatString: 0
+		lineageTag: bfefea04-df6c-44fa-83ee-1e80f8b02ef2
+		summarizeBy: sum
+		sourceColumn: quebras_soja
+
+		annotation SummarizationSetBy = Automatic
+
+	column pct_sem_seguro
+		dataType: double
+		lineageTag: 669b0c8e-cc13-421c-b561-8aead262260d
+		summarizeBy: sum
+		sourceColumn: pct_sem_seguro
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column pct_soja
+		dataType: double
+		lineageTag: 11a8374d-9936-4d71-a05c-c06606e537a0
+		summarizeBy: sum
+		sourceColumn: pct_soja
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition vw_exposicao_municipio = m
+		mode: import
+		source =
+				let
+				    Fonte = Csv.Document(File.Contents("C:\Users\Danilo\Desktop\projeto bi #1\dados\tratados\vw_exposicao_municipio.csv"),[Delimiter=";", Columns=7, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    #"Cabeçalhos Promovidos" = Table.PromoteHeaders(Fonte, [PromoteAllScalars=true]),
+				    #"Tipo Alterado" = Table.TransformColumnTypes(#"Cabeçalhos Promovidos",{{"cod_ibge", type text}, {"custeio_medio_mi", type number}, {"credito_por_100", type number}, {"crescimento_relativo", type number}, {"quebras_soja", Int64.Type}, {"pct_sem_seguro", type number}, {"pct_soja", type number}})
+				in
+				    #"Tipo Alterado"
+
+	annotation PBI_NavigationStepName = Navegação
+
+	annotation PBI_ResultType = Table
+

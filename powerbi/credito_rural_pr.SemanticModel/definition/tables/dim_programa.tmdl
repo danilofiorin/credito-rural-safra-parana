@@ -1,0 +1,42 @@
+table dim_programa
+	lineageTag: 417b2283-21e3-49de-b303-85d843d03f3e
+
+	column cd_programa
+		dataType: int64
+		formatString: 0
+		lineageTag: 5e13e434-8861-4232-9553-58489618f762
+		summarizeBy: none
+		sourceColumn: cd_programa
+
+		annotation SummarizationSetBy = Automatic
+
+	column programa
+		dataType: string
+		lineageTag: 54ad926e-1e6e-498e-bf2e-569f136fa875
+		summarizeBy: none
+		sourceColumn: programa
+
+		annotation SummarizationSetBy = Automatic
+
+	column publico
+		dataType: string
+		lineageTag: 852b577f-fde2-4acd-ac61-c612d762f9dc
+		summarizeBy: none
+		sourceColumn: publico
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_programa = m
+		mode: import
+		source =
+				let
+				    Fonte = Csv.Document(File.Contents("C:\Users\Danilo\Desktop\projeto bi #1\dados\tratados\dim_programa.csv"),[Delimiter=";", Columns=3, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    #"Cabeçalhos Promovidos" = Table.PromoteHeaders(Fonte, [PromoteAllScalars=true]),
+				    #"Tipo Alterado" = Table.TransformColumnTypes(#"Cabeçalhos Promovidos",{{"cd_programa", Int64.Type}, {"programa", type text}, {"publico", type text}})
+				in
+				    #"Tipo Alterado"
+
+	annotation PBI_NavigationStepName = Navegação
+
+	annotation PBI_ResultType = Table
+

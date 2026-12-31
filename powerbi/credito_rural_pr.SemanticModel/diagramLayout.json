@@ -1,0 +1,190 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 662.70135110019078,
+        "y": 75.421244585246512
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 339.82920120021788,
+            "y": 292.37702597875682
+          },
+          "nodeIndex": "dim_cultura",
+          "nodeLineageTag": "48414e08-2aa4-4794-a5bf-c053932f1d99",
+          "size": {
+            "height": 176,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1058.164383300739,
+            "y": 569.32887086561573
+          },
+          "nodeIndex": "dim_municipio",
+          "nodeLineageTag": "f747cdc0-1dda-4ebe-b240-30e26ec5a877",
+          "size": {
+            "height": 272,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 50,
+            "y": 373.18396068713969
+          },
+          "nodeIndex": "dim_programa",
+          "nodeLineageTag": "417b2283-21e3-49de-b303-85d843d03f3e",
+          "size": {
+            "height": 152,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 628.65298908680347,
+            "y": 160.05371591526796
+          },
+          "nodeIndex": "dim_safra",
+          "nodeLineageTag": "20564b33-a86e-4438-9d9d-a1c60799d123",
+          "size": {
+            "height": 248,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 112.6807515457391,
+            "y": 1118.6008570442646
+          },
+          "nodeIndex": "dim_seguro",
+          "nodeLineageTag": "8d636ff8-bd50-4b4b-b201-b05e363421a9",
+          "size": {
+            "height": 152,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 402.61626456005,
+            "y": 831.56110004559525
+          },
+          "nodeIndex": "fato_custeio",
+          "nodeLineageTag": "9b55606f-bba5-47d3-b595-4872e31387c8",
+          "size": {
+            "height": 296,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1204.784968219868,
+            "y": 325.39723889501477
+          },
+          "nodeIndex": "fato_lavouras_total",
+          "nodeLineageTag": "cfa74135-7772-482c-819f-a9d29a1310d1",
+          "size": {
+            "height": 176,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 914.91854968997427,
+            "y": 216.38981560447223
+          },
+          "nodeIndex": "fato_producao",
+          "nodeLineageTag": "c7367c56-8e69-45c9-a719-d027746f40f9",
+          "size": {
+            "height": 296,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 55.505989020508196,
+            "y": 580.1729603185629
+          },
+          "nodeIndex": "fato_situacao",
+          "nodeLineageTag": "9e487e6c-56ea-4b2f-a648-f7b576f74aaa",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 692.4202950080894,
+            "y": 569.57633925151492
+          },
+          "nodeIndex": "fato_situacao_municipio",
+          "nodeLineageTag": "c71ab746-37b7-4d96-9e41-af1773aa73fc",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1348.1416911486933,
+            "y": 743.50777264404724
+          },
+          "nodeIndex": "vw_exposicao_municipio",
+          "nodeLineageTag": "38941b6d-f52f-4783-89e1-11191ee25185",
+          "size": {
+            "height": 248,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 250.28755356128175,
+            "y": -50
+          },
+          "nodeIndex": "vw_quebra_credito",
+          "nodeLineageTag": "ab18e2e9-4428-4cf9-afaa-a44d40ed78a3",
+          "size": {
+            "height": 272,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1582.1416911486933,
+            "y": 608.30042852213228
+          },
+          "nodeIndex": "_Medidas",
+          "size": {
+            "height": 104,
+            "width": 234
+          },
+          "zIndex": 0
+        }
+      ],
+      "name": "Todas as tabelas",
+      "zoomValue": 79.553182037699855,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "Todas as tabelas",
+  "defaultDiagram": "Todas as tabelas"
+}

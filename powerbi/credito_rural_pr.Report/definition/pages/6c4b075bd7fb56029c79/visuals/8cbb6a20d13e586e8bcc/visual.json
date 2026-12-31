@@ -1,0 +1,38 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
+  "name": "8cbb6a20d13e586e8bcc",
+  "position": {
+    "x": 32,
+    "y": 990,
+    "z": 31000,
+    "height": 76,
+    "width": 1856,
+    "tabOrder": 31000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Crédito por R$ 100: custeio para cada R$ 100 de produção. Crescimento relativo: acima de 1, o custeio cresceu mais que a produção entre 2014 a 2016 e 2023 a 2025. Quebras na soja: colheitas de 2014 a 2025 abaixo de 80% da média das 5 anteriores. Sem seguro: colheita de 2026.",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI",
+                      "fontSize": "12pt",
+                      "color": "#4B5563"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

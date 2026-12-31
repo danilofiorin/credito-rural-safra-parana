@@ -1,0 +1,400 @@
+﻿cod_ibge;municipio;microrregiao;mesorregiao;regiao_imediata;regiao_intermediaria;latitude;longitude
+4100103;Abatiá;Cornélio Procópio;Norte Pioneiro Paranaense;Santo Antônio da Platina;Londrina;-23,307;-50,30992
+4100202;Adrianópolis;Cerro Azul;Metropolitana de Curitiba;Curitiba;Curitiba;-24,78345;-48,82117
+4100301;Agudos do Sul;Rio Negro;Metropolitana de Curitiba;Curitiba;Curitiba;-26,02724;-49,31103
+4100400;Almirante Tamandaré;Curitiba;Metropolitana de Curitiba;Curitiba;Curitiba;-25,29673;-49,32359
+4100459;Altamira do Paraná;Goioerê;Centro Ocidental Paranaense;Campo Mourão;Maringá;-24,81395;-52,69246
+4100509;Altônia;Umuarama;Noroeste Paranaense;Umuarama;Maringá;-23,90246;-53,94882
+4100608;Alto Paraná;Paranavaí;Noroeste Paranaense;Paranavaí;Maringá;-23,07608;-52,32354
+4100707;Alto Piquiri;Umuarama;Noroeste Paranaense;Umuarama;Maringá;-24,09839;-53,40183
+4100806;Alvorada do Sul;Porecatu;Norte Central Paranaense;Londrina;Londrina;-22,81073;-51,25501
+4100905;Amaporã;Paranavaí;Noroeste Paranaense;Paranavaí;Maringá;-23,12852;-52,83482
+4101002;Ampére;Capanema;Sudoeste Paranaense;Francisco Beltrão;Cascavel;-25,9168;-53,48292
+4101051;Anahy;Cascavel;Oeste Paranaense;Cascavel;Cascavel;-24,64422;-53,14324
+4101101;Andirá;Cornélio Procópio;Norte Pioneiro Paranaense;Santo Antônio da Platina;Londrina;-23,01771;-50,27143
+4101150;Ângulo;Astorga;Norte Central Paranaense;Maringá;Maringá;-23,19185;-51,9183
+4101200;Antonina;Paranaguá;Metropolitana de Curitiba;Paranaguá;Curitiba;-25,30587;-48,72105
+4101309;Antônio Olinto;São Mateus do Sul;Sudeste Paranaense;União da Vitória;Curitiba;-25,9597;-50,12834
+4101408;Apucarana;Apucarana;Norte Central Paranaense;Apucarana;Londrina;-23,57183;-51,4456
+4101507;Arapongas;Apucarana;Norte Central Paranaense;Londrina;Londrina;-23,4408;-51,42848
+4101606;Arapoti;Jaguariaíva;Centro Oriental Paranaense;Ponta Grossa;Ponta Grossa;-24,09239;-49,97569
+4101655;Arapuã;Ivaiporã;Norte Central Paranaense;Ivaiporã;Londrina;-24,34401;-51,81518
+4101705;Araruna;Campo Mourão;Centro Ocidental Paranaense;Campo Mourão;Maringá;-23,9551;-52,57653
+4101804;Araucária;Curitiba;Metropolitana de Curitiba;Curitiba;Curitiba;-25,60863;-49,44153
+4101853;Ariranha do Ivaí;Ivaiporã;Norte Central Paranaense;Ivaiporã;Londrina;-24,37796;-51,53788
+4101903;Assaí;Assaí;Norte Pioneiro Paranaense;Londrina;Londrina;-23,40533;-50,8756
+4102000;Assis Chateaubriand;Toledo;Oeste Paranaense;Toledo;Cascavel;-24,42581;-53,5842
+4102109;Astorga;Astorga;Norte Central Paranaense;Maringá;Maringá;-23,25002;-51,69974
+4102208;Atalaia;Astorga;Norte Central Paranaense;Maringá;Maringá;-23,12814;-52,06478
+4102307;Balsa Nova;Curitiba;Metropolitana de Curitiba;Curitiba;Curitiba;-25,5217;-49,68847
+4102406;Bandeirantes;Cornélio Procópio;Norte Pioneiro Paranaense;Cornélio Procópio ¿ Bandeirantes;Londrina;-23,16088;-50,34592
+4102505;Barbosa Ferraz;Campo Mourão;Centro Ocidental Paranaense;Campo Mourão;Maringá;-24,08228;-52,04655
+4102604;Barracão;Francisco Beltrão;Sudoeste Paranaense;Francisco Beltrão;Cascavel;-26,24648;-53,5315
+4102703;Barra do Jacaré;Jacarezinho;Norte Pioneiro Paranaense;Santo Antônio da Platina;Londrina;-23,10529;-50,15878
+4102752;Bela Vista da Caroba;Capanema;Sudoeste Paranaense;Francisco Beltrão;Cascavel;-25,88094;-53,63413
+4102802;Bela Vista do Paraíso;Porecatu;Norte Central Paranaense;Londrina;Londrina;-23,00508;-51,23551
+4102901;Bituruna;União da Vitória;Sudeste Paranaense;União da Vitória;Curitiba;-26,17148;-51,52897
+4103008;Boa Esperança;Goioerê;Centro Ocidental Paranaense;Campo Mourão;Maringá;-24,25653;-52,75075
+4103024;Boa Esperança do Iguaçu;Francisco Beltrão;Sudoeste Paranaense;Dois Vizinhos;Cascavel;-25,63993;-53,22589
+4103040;Boa Ventura de São Roque;Pitanga;Centro-Sul Paranaense;Pitanga;Guarapuava;-24,85651;-51,56858
+4103057;Boa Vista da Aparecida;Cascavel;Oeste Paranaense;Cascavel;Cascavel;-25,43165;-53,42207
+4103107;Bocaiúva do Sul;Curitiba;Metropolitana de Curitiba;Curitiba;Curitiba;-25,11611;-48,93641
+4103156;Bom Jesus do Sul;Francisco Beltrão;Sudoeste Paranaense;Francisco Beltrão;Cascavel;-26,16328;-53,55284
+4103206;Bom Sucesso;Faxinal;Norte Central Paranaense;Apucarana;Londrina;-23,71312;-51,82473
+4103222;Bom Sucesso do Sul;Pato Branco;Sudoeste Paranaense;Pato Branco;Cascavel;-26,086;-52,83868
+4103305;Borrazópolis;Faxinal;Norte Central Paranaense;Apucarana;Londrina;-23,93913;-51,59177
+4103354;Braganey;Cascavel;Oeste Paranaense;Cascavel;Cascavel;-24,80135;-53,09061
+4103370;Brasilândia do Sul;Umuarama;Noroeste Paranaense;Umuarama;Maringá;-24,16604;-53,54175
+4103404;Cafeara;Astorga;Norte Central Paranaense;Londrina;Londrina;-22,81332;-51,71113
+4103453;Cafelândia;Cascavel;Oeste Paranaense;Cascavel;Cascavel;-24,69169;-53,36439
+4103479;Cafezal do Sul;Umuarama;Noroeste Paranaense;Umuarama;Maringá;-23,93953;-53,56171
+4103503;Califórnia;Apucarana;Norte Central Paranaense;Apucarana;Londrina;-23,66852;-51,33383
+4103602;Cambará;Jacarezinho;Norte Pioneiro Paranaense;Santo Antônio da Platina;Londrina;-22,99704;-50,08272
+4103701;Cambé;Londrina;Norte Central Paranaense;Londrina;Londrina;-23,17954;-51,28441
+4103800;Cambira;Apucarana;Norte Central Paranaense;Apucarana;Londrina;-23,63081;-51,56664
+4103909;Campina da Lagoa;Goioerê;Centro Ocidental Paranaense;Campo Mourão;Maringá;-24,61678;-52,78827
+4103958;Campina do Simão;Guarapuava;Centro-Sul Paranaense;Guarapuava;Guarapuava;-25,13088;-51,78194
+4104006;Campina Grande do Sul;Curitiba;Metropolitana de Curitiba;Curitiba;Curitiba;-25,18657;-48,84476
+4104055;Campo Bonito;Cascavel;Oeste Paranaense;Cascavel;Cascavel;-24,9319;-53,01402
+4104105;Campo do Tenente;Rio Negro;Metropolitana de Curitiba;Curitiba;Curitiba;-25,97806;-49,65645
+4104204;Campo Largo;Curitiba;Metropolitana de Curitiba;Curitiba;Curitiba;-25,29209;-49,61892
+4104253;Campo Magro;Curitiba;Metropolitana de Curitiba;Curitiba;Curitiba;-25,28969;-49,46293
+4104303;Campo Mourão;Campo Mourão;Centro Ocidental Paranaense;Campo Mourão;Maringá;-24,10266;-52,38078
+4104402;Cândido de Abreu;Ivaiporã;Norte Central Paranaense;Ivaiporã;Londrina;-24,64556;-51,25326
+4104428;Candói;Guarapuava;Centro-Sul Paranaense;Guarapuava;Guarapuava;-25,52434;-52,02127
+4104451;Cantagalo;Guarapuava;Centro-Sul Paranaense;Guarapuava;Guarapuava;-25,2879;-52,13114
+4104501;Capanema;Capanema;Sudoeste Paranaense;Francisco Beltrão;Cascavel;-25,61104;-53,76344
+4104600;Capitão Leônidas Marques;Cascavel;Oeste Paranaense;Cascavel;Cascavel;-25,4695;-53,59227
+4104659;Carambeí;Ponta Grossa;Centro Oriental Paranaense;Ponta Grossa;Ponta Grossa;-24,89342;-50,15126
+4104709;Carlópolis;Wenceslau Braz;Norte Pioneiro Paranaense;Santo Antônio da Platina;Londrina;-23,45985;-49,71356
+4104808;Cascavel;Cascavel;Oeste Paranaense;Cascavel;Cascavel;-25,02774;-53,37974
+4104907;Castro;Ponta Grossa;Centro Oriental Paranaense;Ponta Grossa;Ponta Grossa;-24,79948;-49,84173
+4105003;Catanduvas;Cascavel;Oeste Paranaense;Cascavel;Cascavel;-25,24112;-53,15513
+4105102;Centenário do Sul;Astorga;Norte Central Paranaense;Londrina;Londrina;-22,80525;-51,56053
+4105201;Cerro Azul;Cerro Azul;Metropolitana de Curitiba;Curitiba;Curitiba;-24,87532;-49,27961
+4105300;Céu Azul;Foz do Iguaçu;Oeste Paranaense;Cascavel;Cascavel;-25,24644;-53,76194
+4105409;Chopinzinho;Pato Branco;Sudoeste Paranaense;Pato Branco;Cascavel;-25,81208;-52,45085
+4105508;Cianorte;Cianorte;Noroeste Paranaense;Cianorte;Maringá;-23,72762;-52,62713
+4105607;Cidade Gaúcha;Cianorte;Noroeste Paranaense;Umuarama;Maringá;-23,38256;-52,9585
+4105706;Clevelândia;Palmas;Centro-Sul Paranaense;Pato Branco;Cascavel;-26,34453;-52,35837
+4105805;Colombo;Curitiba;Metropolitana de Curitiba;Curitiba;Curitiba;-25,30627;-49,18822
+4105904;Colorado;Astorga;Norte Central Paranaense;Paranacity - Colorado;Maringá;-22,83628;-51,97201
+4106001;Congonhinhas;Cornélio Procópio;Norte Pioneiro Paranaense;Cornélio Procópio ¿ Bandeirantes;Londrina;-23,60588;-50,50371
+4106100;Conselheiro Mairinck;Ibaiti;Norte Pioneiro Paranaense;Ibaiti;Londrina;-23,59732;-50,12971
+4106209;Contenda;Curitiba;Metropolitana de Curitiba;Curitiba;Curitiba;-25,71936;-49,52637
+4106308;Corbélia;Cascavel;Oeste Paranaense;Cascavel;Cascavel;-24,74225;-53,23715
+4106407;Cornélio Procópio;Cornélio Procópio;Norte Pioneiro Paranaense;Cornélio Procópio ¿ Bandeirantes;Londrina;-23,22595;-50,6235
+4106456;Coronel Domingos Soares;Palmas;Centro-Sul Paranaense;Pato Branco;Cascavel;-26,18216;-51,92518
+4106506;Coronel Vivida;Pato Branco;Sudoeste Paranaense;Pato Branco;Cascavel;-25,99233;-52,56448
+4106555;Corumbataí do Sul;Campo Mourão;Centro Ocidental Paranaense;Campo Mourão;Maringá;-24,12359;-52,14217
+4106571;Cruzeiro do Iguaçu;Francisco Beltrão;Sudoeste Paranaense;Dois Vizinhos;Cascavel;-25,59546;-53,12986
+4106605;Cruzeiro do Oeste;Umuarama;Noroeste Paranaense;Umuarama;Maringá;-23,75889;-53,08339
+4106704;Cruzeiro do Sul;Paranavaí;Noroeste Paranaense;Paranacity - Colorado;Maringá;-22,98782;-52,16216
+4106803;Cruz Machado;União da Vitória;Sudeste Paranaense;União da Vitória;Curitiba;-25,92251;-51,23193
+4106852;Cruzmaltina;Faxinal;Norte Central Paranaense;Ivaiporã;Londrina;-24,01978;-51,47546
+4106902;Curitiba;Curitiba;Metropolitana de Curitiba;Curitiba;Curitiba;-25,47777;-49,28827
+4107009;Curiúva;Ibaiti;Norte Pioneiro Paranaense;Telêmaco Borba;Ponta Grossa;-24,01317;-50,46526
+4107108;Diamante do Norte;Paranavaí;Noroeste Paranaense;Paranavaí;Maringá;-22,6351;-52,89264
+4107124;Diamante do Sul;Cascavel;Oeste Paranaense;Cascavel;Cascavel;-24,99038;-52,70435
+4107157;Diamante D'Oeste;Toledo;Oeste Paranaense;Cascavel;Cascavel;-24,95442;-54,10033
+4107207;Dois Vizinhos;Francisco Beltrão;Sudoeste Paranaense;Dois Vizinhos;Cascavel;-25,75017;-53,07535
+4107256;Douradina;Umuarama;Noroeste Paranaense;Umuarama;Maringá;-23,34738;-53,29012
+4107306;Doutor Camargo;Floraí;Norte Central Paranaense;Maringá;Maringá;-23,56084;-52,21506
+4107405;Enéas Marques;Francisco Beltrão;Sudoeste Paranaense;Francisco Beltrão;Cascavel;-25,90649;-53,15374
+4107504;Engenheiro Beltrão;Campo Mourão;Centro Ocidental Paranaense;Campo Mourão;Maringá;-23,75964;-52,26951
+4107520;Esperança Nova;Umuarama;Noroeste Paranaense;Umuarama;Maringá;-23,71403;-53,79736
+4107538;Entre Rios do Oeste;Toledo;Oeste Paranaense;Marechal Cândido Rondon;Cascavel;-24,71315;-54,22164
+4107546;Espigão Alto do Iguaçu;Guarapuava;Centro-Sul Paranaense;Laranjeiras do Sul - Quedas do Iguaçu;Cascavel;-25,35224;-52,78678
+4107553;Farol;Campo Mourão;Centro Ocidental Paranaense;Campo Mourão;Maringá;-24,12351;-52,62864
+4107603;Faxinal;Faxinal;Norte Central Paranaense;Ivaiporã;Londrina;-24,00352;-51,28517
+4107652;Fazenda Rio Grande;Curitiba;Metropolitana de Curitiba;Curitiba;Curitiba;-25,67643;-49,29772
+4107702;Fênix;Campo Mourão;Centro Ocidental Paranaense;Campo Mourão;Maringá;-23,90121;-52,02994
+4107736;Fernandes Pinheiro;Prudentópolis;Sudeste Paranaense;Irati;Ponta Grossa;-25,5166;-50,51036
+4107751;Figueira;Ibaiti;Norte Pioneiro Paranaense;Ibaiti;Londrina;-23,87669;-50,43057
+4107801;Floraí;Floraí;Norte Central Paranaense;Maringá;Maringá;-23,33267;-52,34817
+4107850;Flor da Serra do Sul;Francisco Beltrão;Sudoeste Paranaense;Francisco Beltrão;Cascavel;-26,23741;-53,29225
+4107900;Floresta;Floraí;Norte Central Paranaense;Maringá;Maringá;-23,60725;-52,08972
+4108007;Florestópolis;Porecatu;Norte Central Paranaense;Londrina;Londrina;-22,89335;-51,40275
+4108106;Flórida;Astorga;Norte Central Paranaense;Maringá;Maringá;-23,10561;-51,95652
+4108205;Formosa do Oeste;Toledo;Oeste Paranaense;Toledo;Cascavel;-24,29317;-53,33167
+4108304;Foz do Iguaçu;Foz do Iguaçu;Oeste Paranaense;Foz do Iguaçu;Cascavel;-25,46777;-54,48314
+4108320;Francisco Alves;Umuarama;Noroeste Paranaense;Umuarama;Maringá;-24,09471;-53,8722
+4108403;Francisco Beltrão;Francisco Beltrão;Sudoeste Paranaense;Francisco Beltrão;Cascavel;-26,04764;-53,13237
+4108452;Foz do Jordão;Guarapuava;Centro-Sul Paranaense;Guarapuava;Guarapuava;-25,69951;-52,09103
+4108502;General Carneiro;União da Vitória;Sudeste Paranaense;União da Vitória;Curitiba;-26,47282;-51,3921
+4108551;Godoy Moreira;Ivaiporã;Norte Central Paranaense;Ivaiporã;Londrina;-24,15972;-51,9072
+4108601;Goioerê;Goioerê;Centro Ocidental Paranaense;Campo Mourão;Maringá;-24,17244;-53,05216
+4108650;Goioxim;Guarapuava;Centro-Sul Paranaense;Guarapuava;Guarapuava;-25,12984;-51,99468
+4108700;Grandes Rios;Ivaiporã;Norte Central Paranaense;Ivaiporã;Londrina;-24,1906;-51,44773
+4108809;Guaíra;Toledo;Oeste Paranaense;Toledo;Cascavel;-24,19076;-54,23117
+4108908;Guairaçá;Paranavaí;Noroeste Paranaense;Paranavaí;Maringá;-22,92276;-52,74007
+4108957;Guamiranga;Prudentópolis;Sudeste Paranaense;Guarapuava;Guarapuava;-25,17068;-50,83958
+4109005;Guapirama;Wenceslau Braz;Norte Pioneiro Paranaense;Santo Antônio da Platina;Londrina;-23,46809;-50,07721
+4109104;Guaporema;Cianorte;Noroeste Paranaense;Cianorte;Maringá;-23,32524;-52,82636
+4109203;Guaraci;Astorga;Norte Central Paranaense;Londrina;Londrina;-22,95676;-51,67892
+4109302;Guaraniaçu;Cascavel;Oeste Paranaense;Cascavel;Cascavel;-25,05503;-52,86281
+4109401;Guarapuava;Guarapuava;Centro-Sul Paranaense;Guarapuava;Guarapuava;-25,37157;-51,49094
+4109500;Guaraqueçaba;Paranaguá;Metropolitana de Curitiba;Paranaguá;Curitiba;-25,23367;-48,36684
+4109609;Guaratuba;Paranaguá;Metropolitana de Curitiba;Paranaguá;Curitiba;-25,81771;-48,76868
+4109658;Honório Serpa;Palmas;Centro-Sul Paranaense;Pato Branco;Cascavel;-26,16275;-52,37235
+4109708;Ibaiti;Ibaiti;Norte Pioneiro Paranaense;Ibaiti;Londrina;-23,77828;-50,28734
+4109757;Ibema;Cascavel;Oeste Paranaense;Cascavel;Cascavel;-25,15206;-53,02395
+4109807;Ibiporã;Londrina;Norte Central Paranaense;Londrina;Londrina;-23,23658;-51,03793
+4109906;Icaraíma;Umuarama;Noroeste Paranaense;Umuarama;Maringá;-23,37366;-53,58564
+4110003;Iguaraçu;Astorga;Norte Central Paranaense;Maringá;Maringá;-23,22665;-51,84662
+4110052;Iguatu;Cascavel;Oeste Paranaense;Cascavel;Cascavel;-24,68853;-53,08647
+4110078;Imbaú;Telêmaco Borba;Centro Oriental Paranaense;Telêmaco Borba;Ponta Grossa;-24,4384;-50,74176
+4110102;Imbituva;Prudentópolis;Sudeste Paranaense;Irati;Ponta Grossa;-25,22588;-50,65552
+4110201;Inácio Martins;Guarapuava;Centro-Sul Paranaense;Guarapuava;Guarapuava;-25,6346;-51,1975
+4110300;Inajá;Paranavaí;Noroeste Paranaense;Paranacity - Colorado;Maringá;-22,7188;-52,2254
+4110409;Indianópolis;Cianorte;Noroeste Paranaense;Cianorte;Maringá;-23,48685;-52,67302
+4110508;Ipiranga;Prudentópolis;Sudeste Paranaense;Ponta Grossa;Ponta Grossa;-24,9926;-50,58899
+4110607;Iporã;Umuarama;Noroeste Paranaense;Umuarama;Maringá;-24,04513;-53,71985
+4110656;Iracema do Oeste;Toledo;Oeste Paranaense;Toledo;Cascavel;-24,43889;-53,35219
+4110706;Irati;Irati;Sudeste Paranaense;Irati;Ponta Grossa;-25,48853;-50,8253
+4110805;Iretama;Campo Mourão;Centro Ocidental Paranaense;Campo Mourão;Maringá;-24,35218;-52,11099
+4110904;Itaguajé;Astorga;Norte Central Paranaense;Paranacity - Colorado;Maringá;-22,65968;-51,96776
+4110953;Itaipulândia;Foz do Iguaçu;Oeste Paranaense;Foz do Iguaçu;Cascavel;-25,15625;-54,35819
+4111001;Itambaracá;Cornélio Procópio;Norte Pioneiro Paranaense;Cornélio Procópio ¿ Bandeirantes;Londrina;-22,98252;-50,41401
+4111100;Itambé;Floraí;Norte Central Paranaense;Maringá;Maringá;-23,70623;-52,00835
+4111209;Itapejara d'Oeste;Pato Branco;Sudoeste Paranaense;Pato Branco;Cascavel;-25,98614;-52,82375
+4111258;Itaperuçu;Curitiba;Metropolitana de Curitiba;Curitiba;Curitiba;-25,12544;-49,49016
+4111308;Itaúna do Sul;Paranavaí;Noroeste Paranaense;Paranavaí;Maringá;-22,72884;-52,89833
+4111407;Ivaí;Prudentópolis;Sudeste Paranaense;Ponta Grossa;Ponta Grossa;-24,98713;-50,8601
+4111506;Ivaiporã;Ivaiporã;Norte Central Paranaense;Ivaiporã;Londrina;-24,28319;-51,62946
+4111555;Ivaté;Umuarama;Noroeste Paranaense;Umuarama;Maringá;-23,35429;-53,42437
+4111605;Ivatuba;Floraí;Norte Central Paranaense;Maringá;Maringá;-23,59878;-52,1773
+4111704;Jaboti;Ibaiti;Norte Pioneiro Paranaense;Ibaiti;Londrina;-23,71814;-50,08021
+4111803;Jacarezinho;Jacarezinho;Norte Pioneiro Paranaense;Santo Antônio da Platina;Londrina;-23,15064;-49,94726
+4111902;Jaguapitã;Astorga;Norte Central Paranaense;Londrina;Londrina;-23,06493;-51,55645
+4112009;Jaguariaíva;Jaguariaíva;Centro Oriental Paranaense;Ponta Grossa;Ponta Grossa;-24,33101;-49,70495
+4112108;Jandaia do Sul;Apucarana;Norte Central Paranaense;Apucarana;Londrina;-23,62793;-51,68496
+4112207;Janiópolis;Goioerê;Centro Ocidental Paranaense;Campo Mourão;Maringá;-24,12832;-52,81115
+4112306;Japira;Ibaiti;Norte Pioneiro Paranaense;Ibaiti;Londrina;-23,73293;-50,16298
+4112405;Japurá;Cianorte;Noroeste Paranaense;Cianorte;Maringá;-23,4388;-52,54109
+4112504;Jardim Alegre;Ivaiporã;Norte Central Paranaense;Ivaiporã;Londrina;-24,2058;-51,76847
+4112603;Jardim Olinda;Paranavaí;Noroeste Paranaense;Paranacity - Colorado;Maringá;-22,57384;-52,0796
+4112702;Jataizinho;Assaí;Norte Pioneiro Paranaense;Londrina;Londrina;-23,25108;-50,92423
+4112751;Jesuítas;Toledo;Oeste Paranaense;Toledo;Cascavel;-24,41391;-53,41004
+4112801;Joaquim Távora;Wenceslau Braz;Norte Pioneiro Paranaense;Santo Antônio da Platina;Londrina;-23,45717;-49,91063
+4112900;Jundiaí do Sul;Jacarezinho;Norte Pioneiro Paranaense;Santo Antônio da Platina;Londrina;-23,4737;-50,2323
+4112959;Juranda;Goioerê;Centro Ocidental Paranaense;Campo Mourão;Maringá;-24,39729;-52,83468
+4113007;Jussara;Cianorte;Noroeste Paranaense;Cianorte;Maringá;-23,63695;-52,44797
+4113106;Kaloré;Faxinal;Norte Central Paranaense;Apucarana;Londrina;-23,85741;-51,69
+4113205;Lapa;Lapa;Metropolitana de Curitiba;Curitiba;Curitiba;-25,7706;-49,87121
+4113254;Laranjal;Pitanga;Centro-Sul Paranaense;Pitanga;Guarapuava;-24,90181;-52,4902
+4113304;Laranjeiras do Sul;Guarapuava;Centro-Sul Paranaense;Laranjeiras do Sul - Quedas do Iguaçu;Cascavel;-25,34609;-52,38194
+4113403;Leópolis;Cornélio Procópio;Norte Pioneiro Paranaense;Cornélio Procópio ¿ Bandeirantes;Londrina;-23,02643;-50,71143
+4113429;Lidianópolis;Ivaiporã;Norte Central Paranaense;Ivaiporã;Londrina;-24,08612;-51,63954
+4113452;Lindoeste;Cascavel;Oeste Paranaense;Cascavel;Cascavel;-25,25779;-53,55851
+4113502;Loanda;Paranavaí;Noroeste Paranaense;Loanda;Maringá;-22,94915;-53,07118
+4113601;Lobato;Astorga;Norte Central Paranaense;Paranacity - Colorado;Maringá;-22,9816;-51,98702
+4113700;Londrina;Londrina;Norte Central Paranaense;Londrina;Londrina;-23,51421;-51,1103
+4113734;Luiziana;Campo Mourão;Centro Ocidental Paranaense;Campo Mourão;Maringá;-24,34756;-52,33081
+4113759;Lunardelli;Ivaiporã;Norte Central Paranaense;Ivaiporã;Londrina;-24,08018;-51,77093
+4113809;Lupionópolis;Astorga;Norte Central Paranaense;Londrina;Londrina;-22,728;-51,66457
+4113908;Mallet;Irati;Sudeste Paranaense;Irati;Ponta Grossa;-25,88182;-50,85684
+4114005;Mamborê;Campo Mourão;Centro Ocidental Paranaense;Campo Mourão;Maringá;-24,36104;-52,58897
+4114104;Mandaguaçu;Astorga;Norte Central Paranaense;Maringá;Maringá;-23,27876;-52,056
+4114203;Mandaguari;Maringá;Norte Central Paranaense;Maringá;Maringá;-23,48222;-51,70644
+4114302;Mandirituba;Curitiba;Metropolitana de Curitiba;Curitiba;Curitiba;-25,84226;-49,32217
+4114351;Manfrinópolis;Francisco Beltrão;Sudoeste Paranaense;Francisco Beltrão;Cascavel;-26,09489;-53,34552
+4114401;Mangueirinha;Palmas;Centro-Sul Paranaense;Pato Branco;Cascavel;-26,03359;-52,20908
+4114500;Manoel Ribas;Ivaiporã;Norte Central Paranaense;Ivaiporã;Londrina;-24,48912;-51,64022
+4114609;Marechal Cândido Rondon;Toledo;Oeste Paranaense;Marechal Cândido Rondon;Cascavel;-24,57154;-54,13693
+4114708;Maria Helena;Umuarama;Noroeste Paranaense;Umuarama;Maringá;-23,58248;-53,22142
+4114807;Marialva;Maringá;Norte Central Paranaense;Maringá;Maringá;-23,53007;-51,86716
+4114906;Marilândia do Sul;Apucarana;Norte Central Paranaense;Apucarana;Londrina;-23,77317;-51,28357
+4115002;Marilena;Paranavaí;Noroeste Paranaense;Paranavaí;Maringá;-22,73272;-53,06441
+4115101;Mariluz;Umuarama;Noroeste Paranaense;Umuarama;Maringá;-24,05377;-53,21069
+4115200;Maringá;Maringá;Norte Central Paranaense;Maringá;Maringá;-23,4007;-51,96781
+4115309;Mariópolis;Pato Branco;Sudoeste Paranaense;Pato Branco;Cascavel;-26,33596;-52,5808
+4115358;Maripá;Toledo;Oeste Paranaense;Toledo;Cascavel;-24,44474;-53,7916
+4115408;Marmeleiro;Francisco Beltrão;Sudoeste Paranaense;Francisco Beltrão;Cascavel;-26,24649;-53,09294
+4115457;Marquinho;Guarapuava;Centro-Sul Paranaense;Laranjeiras do Sul - Quedas do Iguaçu;Cascavel;-25,0994;-52,25226
+4115507;Marumbi;Faxinal;Norte Central Paranaense;Apucarana;Londrina;-23,75436;-51,65967
+4115606;Matelândia;Foz do Iguaçu;Oeste Paranaense;Cascavel;Cascavel;-25,35091;-53,90628
+4115705;Matinhos;Paranaguá;Metropolitana de Curitiba;Paranaguá;Curitiba;-25,76145;-48,55481
+4115739;Mato Rico;Pitanga;Centro-Sul Paranaense;Pitanga;Guarapuava;-24,70164;-52,21223
+4115754;Mauá da Serra;Apucarana;Norte Central Paranaense;Apucarana;Londrina;-23,91091;-51,18062
+4115804;Medianeira;Foz do Iguaçu;Oeste Paranaense;Foz do Iguaçu;Cascavel;-25,263;-54,09183
+4115853;Mercedes;Toledo;Oeste Paranaense;Marechal Cândido Rondon;Cascavel;-24,43318;-54,18618
+4115903;Mirador;Paranavaí;Noroeste Paranaense;Paranavaí;Maringá;-23,20249;-52,74625
+4116000;Miraselva;Porecatu;Norte Central Paranaense;Londrina;Londrina;-22,97302;-51,4851
+4116059;Missal;Foz do Iguaçu;Oeste Paranaense;Foz do Iguaçu;Cascavel;-25,09561;-54,24128
+4116109;Moreira Sales;Goioerê;Centro Ocidental Paranaense;Campo Mourão;Maringá;-24,02429;-53,00561
+4116208;Morretes;Paranaguá;Metropolitana de Curitiba;Paranaguá;Curitiba;-25,51843;-48,85608
+4116307;Munhoz de Melo;Astorga;Norte Central Paranaense;Maringá;Maringá;-23,13037;-51,73476
+4116406;Nossa Senhora das Graças;Astorga;Norte Central Paranaense;Paranacity - Colorado;Maringá;-22,91396;-51,79817
+4116505;Nova Aliança do Ivaí;Paranavaí;Noroeste Paranaense;Paranavaí;Maringá;-23,16977;-52,61057
+4116604;Nova América da Colina;Cornélio Procópio;Norte Pioneiro Paranaense;Cornélio Procópio ¿ Bandeirantes;Londrina;-23,34545;-50,70674
+4116703;Nova Aurora;Cascavel;Oeste Paranaense;Cascavel;Cascavel;-24,50155;-53,27618
+4116802;Nova Cantu;Goioerê;Centro Ocidental Paranaense;Campo Mourão;Maringá;-24,65912;-52,55901
+4116901;Nova Esperança;Astorga;Norte Central Paranaense;Maringá;Maringá;-23,19146;-52,25103
+4116950;Nova Esperança do Sudoeste;Francisco Beltrão;Sudoeste Paranaense;Francisco Beltrão;Cascavel;-25,8989;-53,25785
+4117008;Nova Fátima;Cornélio Procópio;Norte Pioneiro Paranaense;Cornélio Procópio ¿ Bandeirantes;Londrina;-23,41872;-50,5384
+4117057;Nova Laranjeiras;Guarapuava;Centro-Sul Paranaense;Laranjeiras do Sul - Quedas do Iguaçu;Cascavel;-25,22554;-52,57456
+4117107;Nova Londrina;Paranavaí;Noroeste Paranaense;Paranavaí;Maringá;-22,78689;-52,95486
+4117206;Nova Olímpia;Umuarama;Noroeste Paranaense;Umuarama;Maringá;-23,42681;-53,07211
+4117214;Nova Santa Bárbara;Assaí;Norte Pioneiro Paranaense;Cornélio Procópio ¿ Bandeirantes;Londrina;-23,59228;-50,74312
+4117222;Nova Santa Rosa;Toledo;Oeste Paranaense;Marechal Cândido Rondon;Cascavel;-24,44027;-53,95861
+4117255;Nova Prata do Iguaçu;Francisco Beltrão;Sudoeste Paranaense;Dois Vizinhos;Cascavel;-25,59065;-53,37841
+4117271;Nova Tebas;Ivaiporã;Norte Central Paranaense;Pitanga;Guarapuava;-24,45937;-51,94409
+4117297;Novo Itacolomi;Apucarana;Norte Central Paranaense;Apucarana;Londrina;-23,78027;-51,53207
+4117305;Ortigueira;Telêmaco Borba;Centro Oriental Paranaense;Telêmaco Borba;Ponta Grossa;-24,13521;-50,94658
+4117404;Ourizona;Floraí;Norte Central Paranaense;Maringá;Maringá;-23,45969;-52,23151
+4117453;Ouro Verde do Oeste;Toledo;Oeste Paranaense;Toledo;Cascavel;-24,7938;-53,90946
+4117503;Paiçandu;Maringá;Norte Central Paranaense;Maringá;Maringá;-23,46512;-52,12228
+4117602;Palmas;Palmas;Centro-Sul Paranaense;Pato Branco;Cascavel;-26,45125;-51,81439
+4117701;Palmeira;Ponta Grossa;Centro Oriental Paranaense;Ponta Grossa;Ponta Grossa;-25,44267;-50,05779
+4117800;Palmital;Pitanga;Centro-Sul Paranaense;Pitanga;Guarapuava;-24,87601;-52,2656
+4117909;Palotina;Toledo;Oeste Paranaense;Toledo;Cascavel;-24,27474;-53,8241
+4118006;Paraíso do Norte;Paranavaí;Noroeste Paranaense;Paranavaí;Maringá;-23,26827;-52,63536
+4118105;Paranacity;Paranavaí;Noroeste Paranaense;Paranacity - Colorado;Maringá;-22,84721;-52,14447
+4118204;Paranaguá;Paranaguá;Metropolitana de Curitiba;Paranaguá;Curitiba;-25,5273;-48,51759
+4118303;Paranapoema;Paranavaí;Noroeste Paranaense;Paranacity - Colorado;Maringá;-22,66057;-52,10229
+4118402;Paranavaí;Paranavaí;Noroeste Paranaense;Paranavaí;Maringá;-22,92138;-52,51062
+4118451;Pato Bragado;Toledo;Oeste Paranaense;Marechal Cândido Rondon;Cascavel;-24,63408;-54,24829
+4118501;Pato Branco;Pato Branco;Sudoeste Paranaense;Pato Branco;Cascavel;-26,16865;-52,66336
+4118600;Paula Freitas;União da Vitória;Sudeste Paranaense;União da Vitória;Curitiba;-26,17734;-50,86084
+4118709;Paulo Frontin;União da Vitória;Sudeste Paranaense;União da Vitória;Curitiba;-26,0623;-50,74967
+4118808;Peabiru;Campo Mourão;Centro Ocidental Paranaense;Campo Mourão;Maringá;-23,93119;-52,32663
+4118857;Perobal;Umuarama;Noroeste Paranaense;Umuarama;Maringá;-23,92255;-53,3652
+4118907;Pérola;Umuarama;Noroeste Paranaense;Umuarama;Maringá;-23,83257;-53,70643
+4119004;Pérola d'Oeste;Capanema;Sudoeste Paranaense;Francisco Beltrão;Cascavel;-25,84961;-53,75876
+4119103;Piên;Rio Negro;Metropolitana de Curitiba;Curitiba;Curitiba;-26,0904;-49,45356
+4119152;Pinhais;Curitiba;Metropolitana de Curitiba;Curitiba;Curitiba;-25,41973;-49,15564
+4119202;Pinhalão;Ibaiti;Norte Pioneiro Paranaense;Ibaiti;Londrina;-23,90351;-50,06151
+4119251;Pinhal de São Bento;Francisco Beltrão;Sudoeste Paranaense;Francisco Beltrão;Cascavel;-26,01626;-53,47755
+4119301;Pinhão;Guarapuava;Centro-Sul Paranaense;Guarapuava;Guarapuava;-25,78545;-51,63239
+4119400;Piraí do Sul;Jaguariaíva;Centro Oriental Paranaense;Ponta Grossa;Ponta Grossa;-24,4746;-49,92758
+4119509;Piraquara;Curitiba;Metropolitana de Curitiba;Curitiba;Curitiba;-25,47238;-49,05272
+4119608;Pitanga;Pitanga;Centro-Sul Paranaense;Pitanga;Guarapuava;-24,69111;-51,78035
+4119657;Pitangueiras;Londrina;Norte Central Paranaense;Londrina;Londrina;-23,20928;-51,57195
+4119707;Planaltina do Paraná;Paranavaí;Noroeste Paranaense;Paranavaí;Maringá;-23,09155;-52,93449
+4119806;Planalto;Capanema;Sudoeste Paranaense;Francisco Beltrão;Cascavel;-25,73742;-53,70786
+4119905;Ponta Grossa;Ponta Grossa;Centro Oriental Paranaense;Ponta Grossa;Ponta Grossa;-25,13969;-50,08089
+4119954;Pontal do Paraná;Paranaguá;Metropolitana de Curitiba;Paranaguá;Curitiba;-25,63678;-48,47475
+4120002;Porecatu;Porecatu;Norte Central Paranaense;Londrina;Londrina;-22,7425;-51,41003
+4120101;Porto Amazonas;Lapa;Metropolitana de Curitiba;Ponta Grossa;Ponta Grossa;-25,52999;-49,89529
+4120150;Porto Barreiro;Guarapuava;Centro-Sul Paranaense;Laranjeiras do Sul - Quedas do Iguaçu;Cascavel;-25,58459;-52,38227
+4120200;Porto Rico;Paranavaí;Noroeste Paranaense;Loanda;Maringá;-22,83314;-53,31368
+4120309;Porto Vitória;União da Vitória;Sudeste Paranaense;União da Vitória;Curitiba;-26,22798;-51,22252
+4120333;Prado Ferreira;Porecatu;Norte Central Paranaense;Londrina;Londrina;-23,02577;-51,40026
+4120358;Pranchita;Capanema;Sudoeste Paranaense;Francisco Beltrão;Cascavel;-25,96605;-53,72145
+4120408;Presidente Castelo Branco;Astorga;Norte Central Paranaense;Maringá;Maringá;-23,26358;-52,14928
+4120507;Primeiro de Maio;Porecatu;Norte Central Paranaense;Londrina;Londrina;-22,86242;-51,0741
+4120606;Prudentópolis;Prudentópolis;Sudeste Paranaense;Guarapuava;Guarapuava;-25,13061;-51,09782
+4120655;Quarto Centenário;Goioerê;Centro Ocidental Paranaense;Campo Mourão;Maringá;-24,30315;-53,1553
+4120705;Quatiguá;Wenceslau Braz;Norte Pioneiro Paranaense;Santo Antônio da Platina;Londrina;-23,56222;-49,93176
+4120804;Quatro Barras;Curitiba;Metropolitana de Curitiba;Curitiba;Curitiba;-25,36884;-48,9947
+4120853;Quatro Pontes;Toledo;Oeste Paranaense;Marechal Cândido Rondon;Cascavel;-24,57123;-53,97614
+4120903;Quedas do Iguaçu;Guarapuava;Centro-Sul Paranaense;Laranjeiras do Sul - Quedas do Iguaçu;Cascavel;-25,45721;-52,95507
+4121000;Querência do Norte;Paranavaí;Noroeste Paranaense;Loanda;Maringá;-23,0424;-53,52142
+4121109;Quinta do Sol;Campo Mourão;Centro Ocidental Paranaense;Campo Mourão;Maringá;-23,82981;-52,14023
+4121208;Quitandinha;Rio Negro;Metropolitana de Curitiba;Curitiba;Curitiba;-25,91047;-49,48106
+4121257;Ramilândia;Foz do Iguaçu;Oeste Paranaense;Cascavel;Cascavel;-25,0944;-54,07601
+4121307;Rancho Alegre;Assaí;Norte Pioneiro Paranaense;Cornélio Procópio ¿ Bandeirantes;Londrina;-23,07997;-50,91971
+4121356;Rancho Alegre D'Oeste;Goioerê;Centro Ocidental Paranaense;Campo Mourão;Maringá;-24,29026;-52,96093
+4121406;Realeza;Capanema;Sudoeste Paranaense;Francisco Beltrão;Cascavel;-25,67444;-53,54322
+4121505;Rebouças;Irati;Sudeste Paranaense;Irati;Ponta Grossa;-25,65852;-50,62096
+4121604;Renascença;Francisco Beltrão;Sudoeste Paranaense;Francisco Beltrão;Cascavel;-26,22507;-52,95123
+4121703;Reserva;Telêmaco Borba;Centro Oriental Paranaense;Telêmaco Borba;Ponta Grossa;-24,59567;-50,9564
+4121752;Reserva do Iguaçu;Guarapuava;Centro-Sul Paranaense;Guarapuava;Guarapuava;-25,86777;-51,96369
+4121802;Ribeirão Claro;Jacarezinho;Norte Pioneiro Paranaense;Santo Antônio da Platina;Londrina;-23,26166;-49,76293
+4121901;Ribeirão do Pinhal;Cornélio Procópio;Norte Pioneiro Paranaense;Santo Antônio da Platina;Londrina;-23,44821;-50,37413
+4122008;Rio Azul;Irati;Sudeste Paranaense;Irati;Ponta Grossa;-25,721;-50,79248
+4122107;Rio Bom;Faxinal;Norte Central Paranaense;Apucarana;Londrina;-23,79737;-51,43326
+4122156;Rio Bonito do Iguaçu;Guarapuava;Centro-Sul Paranaense;Laranjeiras do Sul - Quedas do Iguaçu;Cascavel;-25,54646;-52,6088
+4122172;Rio Branco do Ivaí;Ivaiporã;Norte Central Paranaense;Ivaiporã;Londrina;-24,34636;-51,33626
+4122206;Rio Branco do Sul;Curitiba;Metropolitana de Curitiba;Curitiba;Curitiba;-25,07651;-49,34714
+4122305;Rio Negro;Rio Negro;Metropolitana de Curitiba;Curitiba;Curitiba;-26,09483;-49,68408
+4122404;Rolândia;Londrina;Norte Central Paranaense;Londrina;Londrina;-23,27137;-51,40925
+4122503;Roncador;Campo Mourão;Centro Ocidental Paranaense;Campo Mourão;Maringá;-24,56594;-52,26114
+4122602;Rondon;Cianorte;Noroeste Paranaense;Cianorte;Maringá;-23,47762;-52,8045
+4122651;Rosário do Ivaí;Ivaiporã;Norte Central Paranaense;Ivaiporã;Londrina;-24,31631;-51,20271
+4122701;Sabáudia;Apucarana;Norte Central Paranaense;Londrina;Londrina;-23,34888;-51,5845
+4122800;Salgado Filho;Francisco Beltrão;Sudoeste Paranaense;Francisco Beltrão;Cascavel;-26,13828;-53,41829
+4122909;Salto do Itararé;Wenceslau Braz;Norte Pioneiro Paranaense;Santo Antônio da Platina;Londrina;-23,63086;-49,68267
+4123006;Salto do Lontra;Francisco Beltrão;Sudoeste Paranaense;Dois Vizinhos;Cascavel;-25,77541;-53,28688
+4123105;Santa Amélia;Cornélio Procópio;Norte Pioneiro Paranaense;Cornélio Procópio ¿ Bandeirantes;Londrina;-23,25876;-50,41005
+4123204;Santa Cecília do Pavão;Assaí;Norte Pioneiro Paranaense;Cornélio Procópio ¿ Bandeirantes;Londrina;-23,54278;-50,79926
+4123303;Santa Cruz de Monte Castelo;Paranavaí;Noroeste Paranaense;Loanda;Maringá;-23,08517;-53,36292
+4123402;Santa Fé;Astorga;Norte Central Paranaense;Maringá;Maringá;-23,063;-51,83864
+4123501;Santa Helena;Toledo;Oeste Paranaense;Toledo;Cascavel;-24,88903;-54,30567
+4123600;Santa Inês;Astorga;Norte Central Paranaense;Paranacity - Colorado;Maringá;-22,71317;-51,89773
+4123709;Santa Isabel do Ivaí;Paranavaí;Noroeste Paranaense;Loanda;Maringá;-23,11431;-53,24069
+4123808;Santa Izabel do Oeste;Capanema;Sudoeste Paranaense;Francisco Beltrão;Cascavel;-25,78382;-53,42317
+4123824;Santa Lúcia;Cascavel;Oeste Paranaense;Cascavel;Cascavel;-25,38316;-53,55316
+4123857;Santa Maria do Oeste;Pitanga;Centro-Sul Paranaense;Pitanga;Guarapuava;-24,90913;-51,9296
+4123907;Santa Mariana;Cornélio Procópio;Norte Pioneiro Paranaense;Cornélio Procópio ¿ Bandeirantes;Londrina;-23,06075;-50,53874
+4123956;Santa Mônica;Paranavaí;Noroeste Paranaense;Loanda;Maringá;-23,15432;-53,10928
+4124004;Santana do Itararé;Wenceslau Braz;Norte Pioneiro Paranaense;Santo Antônio da Platina;Londrina;-23,75066;-49,63236
+4124020;Santa Tereza do Oeste;Cascavel;Oeste Paranaense;Cascavel;Cascavel;-25,03631;-53,60625
+4124053;Santa Terezinha de Itaipu;Foz do Iguaçu;Oeste Paranaense;Foz do Iguaçu;Cascavel;-25,45379;-54,42964
+4124103;Santo Antônio da Platina;Jacarezinho;Norte Pioneiro Paranaense;Santo Antônio da Platina;Londrina;-23,29647;-50,08549
+4124202;Santo Antônio do Caiuá;Paranavaí;Noroeste Paranaense;Paranavaí;Maringá;-22,69885;-52,3563
+4124301;Santo Antônio do Paraíso;Cornélio Procópio;Norte Pioneiro Paranaense;Cornélio Procópio ¿ Bandeirantes;Londrina;-23,58092;-50,63085
+4124400;Santo Antônio do Sudoeste;Francisco Beltrão;Sudoeste Paranaense;Francisco Beltrão;Cascavel;-26,06626;-53,6331
+4124509;Santo Inácio;Astorga;Norte Central Paranaense;Paranacity - Colorado;Maringá;-22,71893;-51,80186
+4124608;São Carlos do Ivaí;Paranavaí;Noroeste Paranaense;Paranavaí;Maringá;-23,34221;-52,48056
+4124707;São Jerônimo da Serra;Assaí;Norte Pioneiro Paranaense;Cornélio Procópio ¿ Bandeirantes;Londrina;-23,71633;-50,77846
+4124806;São João;Pato Branco;Sudoeste Paranaense;Pato Branco;Cascavel;-25,77376;-52,79288
+4124905;São João do Caiuá;Paranavaí;Noroeste Paranaense;Paranavaí;Maringá;-22,83799;-52,33054
+4125001;São João do Ivaí;Ivaiporã;Norte Central Paranaense;Ivaiporã;Londrina;-23,99257;-51,84825
+4125100;São João do Triunfo;São Mateus do Sul;Sudeste Paranaense;Ponta Grossa;Ponta Grossa;-25,67;-50,28692
+4125209;São Jorge d'Oeste;Francisco Beltrão;Sudoeste Paranaense;Dois Vizinhos;Cascavel;-25,65604;-52,93998
+4125308;São Jorge do Ivaí;Floraí;Norte Central Paranaense;Maringá;Maringá;-23,43495;-52,3169
+4125357;São Jorge do Patrocínio;Umuarama;Noroeste Paranaense;Umuarama;Maringá;-23,7389;-53,94688
+4125407;São José da Boa Vista;Wenceslau Braz;Norte Pioneiro Paranaense;Santo Antônio da Platina;Londrina;-23,95859;-49,6713
+4125456;São José das Palmeiras;Toledo;Oeste Paranaense;Toledo;Cascavel;-24,8157;-54,11959
+4125506;São José dos Pinhais;Curitiba;Metropolitana de Curitiba;Curitiba;Curitiba;-25,6644;-49,09519
+4125555;São Manoel do Paraná;Cianorte;Noroeste Paranaense;Cianorte;Maringá;-23,37237;-52,61248
+4125605;São Mateus do Sul;São Mateus do Sul;Sudeste Paranaense;União da Vitória;Curitiba;-25,90806;-50,4419
+4125704;São Miguel do Iguaçu;Foz do Iguaçu;Oeste Paranaense;Foz do Iguaçu;Cascavel;-25,38725;-54,26213
+4125753;São Pedro do Iguaçu;Toledo;Oeste Paranaense;Toledo;Cascavel;-24,90631;-53,8915
+4125803;São Pedro do Ivaí;Ivaiporã;Norte Central Paranaense;Apucarana;Londrina;-23,84555;-51,87197
+4125902;São Pedro do Paraná;Paranavaí;Noroeste Paranaense;Loanda;Maringá;-22,78479;-53,1811
+4126009;São Sebastião da Amoreira;Assaí;Norte Pioneiro Paranaense;Cornélio Procópio ¿ Bandeirantes;Londrina;-23,45474;-50,7223
+4126108;São Tomé;Cianorte;Noroeste Paranaense;Cianorte;Maringá;-23,52453;-52,53873
+4126207;Sapopema;Ibaiti;Norte Pioneiro Paranaense;Cornélio Procópio ¿ Bandeirantes;Londrina;-23,87542;-50,60465
+4126256;Sarandi;Maringá;Norte Central Paranaense;Maringá;Maringá;-23,46856;-51,86713
+4126272;Saudade do Iguaçu;Pato Branco;Sudoeste Paranaense;Pato Branco;Cascavel;-25,71338;-52,60444
+4126306;Sengés;Jaguariaíva;Centro Oriental Paranaense;Ponta Grossa;Ponta Grossa;-24,24878;-49,45596
+4126355;Serranópolis do Iguaçu;Foz do Iguaçu;Oeste Paranaense;Foz do Iguaçu;Cascavel;-25,47683;-54,02755
+4126405;Sertaneja;Cornélio Procópio;Norte Pioneiro Paranaense;Cornélio Procópio ¿ Bandeirantes;Londrina;-22,93419;-50,87486
+4126504;Sertanópolis;Porecatu;Norte Central Paranaense;Londrina;Londrina;-23,05747;-51,07201
+4126603;Siqueira Campos;Wenceslau Braz;Norte Pioneiro Paranaense;Santo Antônio da Platina;Londrina;-23,63902;-49,79275
+4126652;Sulina;Pato Branco;Sudoeste Paranaense;Pato Branco;Cascavel;-25,69333;-52,71878
+4126678;Tamarana;Londrina;Norte Central Paranaense;Londrina;Londrina;-23,8224;-51,05215
+4126702;Tamboara;Paranavaí;Noroeste Paranaense;Paranavaí;Maringá;-23,19855;-52,48384
+4126801;Tapejara;Cianorte;Noroeste Paranaense;Cianorte;Maringá;-23,65833;-52,89042
+4126900;Tapira;Umuarama;Noroeste Paranaense;Umuarama;Maringá;-23,32913;-53,13415
+4127007;Teixeira Soares;Prudentópolis;Sudeste Paranaense;Irati;Ponta Grossa;-25,31372;-50,40855
+4127106;Telêmaco Borba;Telêmaco Borba;Centro Oriental Paranaense;Telêmaco Borba;Ponta Grossa;-24,25004;-50,52245
+4127205;Terra Boa;Campo Mourão;Centro Ocidental Paranaense;Cianorte;Maringá;-23,6967;-52,38815
+4127304;Terra Rica;Paranavaí;Noroeste Paranaense;Paranavaí;Maringá;-22,72954;-52,68144
+4127403;Terra Roxa;Toledo;Oeste Paranaense;Toledo;Cascavel;-24,20851;-54,06268
+4127502;Tibagi;Telêmaco Borba;Centro Oriental Paranaense;Telêmaco Borba;Ponta Grossa;-24,65733;-50,46869
+4127601;Tijucas do Sul;Rio Negro;Metropolitana de Curitiba;Curitiba;Curitiba;-25,90166;-49,11247
+4127700;Toledo;Toledo;Oeste Paranaense;Toledo;Cascavel;-24,70485;-53,77805
+4127809;Tomazina;Wenceslau Braz;Norte Pioneiro Paranaense;Santo Antônio da Platina;Londrina;-23,7255;-49,96276
+4127858;Três Barras do Paraná;Cascavel;Oeste Paranaense;Cascavel;Cascavel;-25,43836;-53,22497
+4127882;Tunas do Paraná;Curitiba;Metropolitana de Curitiba;Curitiba;Curitiba;-24,95246;-48,90256
+4127908;Tuneiras do Oeste;Cianorte;Noroeste Paranaense;Cianorte;Maringá;-23,87923;-52,84346
+4127957;Tupãssi;Toledo;Oeste Paranaense;Toledo;Cascavel;-24,64581;-53,50939
+4127965;Turvo;Guarapuava;Centro-Sul Paranaense;Guarapuava;Guarapuava;-25,01198;-51,48045
+4128005;Ubiratã;Goioerê;Centro Ocidental Paranaense;Campo Mourão;Maringá;-24,50497;-53,02161
+4128104;Umuarama;Umuarama;Noroeste Paranaense;Umuarama;Maringá;-23,67985;-53,41402
+4128203;União da Vitória;União da Vitória;Sudeste Paranaense;União da Vitória;Curitiba;-26,10963;-51,07473
+4128302;Uniflor;Astorga;Norte Central Paranaense;Maringá;Maringá;-23,06705;-52,10964
+4128401;Uraí;Assaí;Norte Pioneiro Paranaense;Cornélio Procópio ¿ Bandeirantes;Londrina;-23,21608;-50,82986
+4128500;Wenceslau Braz;Wenceslau Braz;Norte Pioneiro Paranaense;Santo Antônio da Platina;Londrina;-23,85543;-49,78432
+4128534;Ventania;Telêmaco Borba;Centro Oriental Paranaense;Telêmaco Borba;Ponta Grossa;-24,18974;-50,23985
+4128559;Vera Cruz do Oeste;Foz do Iguaçu;Oeste Paranaense;Cascavel;Cascavel;-25,00806;-53,92056
+4128609;Verê;Francisco Beltrão;Sudoeste Paranaense;Francisco Beltrão;Cascavel;-25,87514;-52,95846
+4128625;Alto Paraíso;Umuarama;Noroeste Paranaense;Umuarama;Maringá;-23,53893;-53,82463
+4128633;Doutor Ulysses;Cerro Azul;Metropolitana de Curitiba;Curitiba;Curitiba;-24,62643;-49,39311
+4128658;Virmond;Guarapuava;Centro-Sul Paranaense;Laranjeiras do Sul - Quedas do Iguaçu;Cascavel;-25,40531;-52,23602
+4128708;Vitorino;Pato Branco;Sudoeste Paranaense;Pato Branco;Cascavel;-26,28095;-52,80808
+4128807;Xambrê;Umuarama;Noroeste Paranaense;Umuarama;Maringá;-23,7359;-53,59188

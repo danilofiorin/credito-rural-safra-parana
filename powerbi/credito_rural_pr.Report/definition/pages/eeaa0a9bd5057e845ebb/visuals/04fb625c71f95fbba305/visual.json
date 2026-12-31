@@ -1,0 +1,38 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
+  "name": "04fb625c71f95fbba305",
+  "position": {
+    "x": 32,
+    "y": 990,
+    "z": 7000,
+    "height": 76,
+    "width": 1856,
+    "tabOrder": 7000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Em atraso: venceu e não foi pago em dia. Alongado: prorrogado ou renegociado. Situação até 18 meses depois do contrato. Por faixa, só contratos com município divulgado (78% dos contratos, 52% do valor). Fontes: Banco Central e IBGE.",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI",
+                      "fontSize": "12pt",
+                      "color": "#4B5563"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

@@ -1,0 +1,95 @@
+relationship bb6ddbc3-442a-4afb-9d46-ed8daad31d9d
+	joinOnDateBehavior: datePartOnly
+	fromColumn: fato_custeio.data_contrato
+	toColumn: LocalDateTable_40cdc972-2d2f-4817-b3af-853636685155.Date
+
+relationship AutoDetected_ccd71582-18dc-4819-87f1-0d32668ab749
+	fromColumn: fato_custeio.cod_ibge
+	toColumn: dim_municipio.cod_ibge
+
+relationship AutoDetected_bccf3340-10cb-4878-a47a-b2081b831463
+	fromColumn: fato_lavouras_total.cod_ibge
+	toColumn: dim_municipio.cod_ibge
+
+relationship AutoDetected_713b4ff3-1aea-4498-8e34-4dc0657f05ba
+	fromColumn: fato_producao.cod_ibge
+	toColumn: dim_municipio.cod_ibge
+
+relationship AutoDetected_95bd3862-1921-454b-a556-8b2803dad330
+	fromColumn: fato_situacao_municipio.cod_ibge
+	toColumn: dim_municipio.cod_ibge
+
+relationship AutoDetected_ae877cfe-2ef8-4013-9f92-3d59c48c12ae
+	crossFilteringBehavior: bothDirections
+	fromCardinality: one
+	fromColumn: vw_exposicao_municipio.cod_ibge
+	toColumn: dim_municipio.cod_ibge
+
+relationship AutoDetected_31502e01-9ad7-427d-ae5c-f46e29db64d1
+	fromColumn: fato_custeio.id_cultura
+	toColumn: dim_cultura.id_cultura
+
+relationship AutoDetected_ef474a4a-b890-45db-90c9-698440429413
+	fromColumn: fato_producao.id_cultura
+	toColumn: dim_cultura.id_cultura
+
+relationship AutoDetected_42c04290-8083-4b09-86af-825bb5960fd6
+	fromColumn: fato_situacao.id_cultura
+	toColumn: dim_cultura.id_cultura
+
+relationship AutoDetected_02a4b172-06ce-45fb-8f6a-812f5269fab6
+	fromColumn: fato_situacao_municipio.id_cultura
+	toColumn: dim_cultura.id_cultura
+
+relationship AutoDetected_631bd36e-d641-44eb-abe1-b20b9d1a1978
+	fromColumn: vw_quebra_credito.id_cultura
+	toColumn: dim_cultura.id_cultura
+
+relationship AutoDetected_7b4b96da-bb13-48eb-b431-dd1cf2a610a3
+	fromColumn: fato_custeio.cd_programa
+	toColumn: dim_programa.cd_programa
+
+relationship AutoDetected_8254d50e-cd3d-4ede-80ea-96918fd628e3
+	fromColumn: fato_situacao.cd_programa
+	toColumn: dim_programa.cd_programa
+
+relationship AutoDetected_10d0c076-6a16-4a0f-811c-bd67f64aaaf6
+	fromColumn: fato_situacao_municipio.cd_programa
+	toColumn: dim_programa.cd_programa
+
+relationship AutoDetected_00a1f0ce-f567-4256-aad6-1297f9f6a64d
+	fromColumn: vw_quebra_credito.cd_programa
+	toColumn: dim_programa.cd_programa
+
+relationship AutoDetected_75985f27-a738-4377-a7b8-942ed5205e00
+	fromColumn: fato_custeio.ano_colheita
+	toColumn: dim_safra.ano_colheita
+
+relationship AutoDetected_a9127ca8-3fb8-4313-920e-dd3f223f8688
+	fromColumn: fato_lavouras_total.ano_colheita
+	toColumn: dim_safra.ano_colheita
+
+relationship AutoDetected_2fcf36bd-44ce-4265-b2fc-64e67a1585b4
+	fromColumn: fato_producao.ano_colheita
+	toColumn: dim_safra.ano_colheita
+
+relationship AutoDetected_b932807d-7d61-42f3-b2a3-997762541faf
+	fromColumn: fato_situacao.ano_colheita
+	toColumn: dim_safra.ano_colheita
+
+relationship AutoDetected_9efc6931-91d0-4721-b6ea-1fdee261465d
+	fromColumn: fato_situacao_municipio.ano_colheita
+	toColumn: dim_safra.ano_colheita
+
+relationship AutoDetected_577d9268-0986-4572-bb37-1bf3d478833c
+	fromColumn: vw_quebra_credito.ano_colheita
+	toColumn: dim_safra.ano_colheita
+
+relationship AutoDetected_1f04d1d2-b73a-4a0a-b2df-d989ee37985d
+	fromColumn: fato_custeio.cd_seguro
+	toColumn: dim_seguro.cd_seguro
+
+relationship AutoDetected_ca9a9350-443b-4a47-8467-d2913384fd8b
+	fromColumn: fato_situacao.cd_seguro
+	toColumn: dim_seguro.cd_seguro
+

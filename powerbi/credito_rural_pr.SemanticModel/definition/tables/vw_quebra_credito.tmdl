@@ -1,0 +1,91 @@
+table vw_quebra_credito
+	lineageTag: ab18e2e9-4428-4cf9-afaa-a44d40ed78a3
+
+	column ano_colheita
+		dataType: int64
+		formatString: 0
+		lineageTag: 89f2d343-59e5-4571-9c4a-0ecfa4e9dd94
+		summarizeBy: none
+		sourceColumn: ano_colheita
+
+		annotation SummarizationSetBy = Automatic
+
+	column id_cultura
+		dataType: int64
+		formatString: 0
+		lineageTag: 7acb708b-d48d-496b-a978-ba91097a0437
+		summarizeBy: none
+		sourceColumn: id_cultura
+
+		annotation SummarizationSetBy = Automatic
+
+	column cd_programa
+		dataType: int64
+		formatString: 0
+		lineageTag: 4df88953-3caf-4511-82d2-9e3bbc9e4842
+		summarizeBy: none
+		sourceColumn: cd_programa
+
+		annotation SummarizationSetBy = Automatic
+
+	column faixa
+		dataType: string
+		lineageTag: 9f62291e-804b-4138-b6f4-9c14c59c83cf
+		summarizeBy: none
+		sourceColumn: faixa
+
+		annotation SummarizationSetBy = Automatic
+
+	column contratos
+		dataType: int64
+		formatString: 0
+		lineageTag: d869d3e7-b63a-4df5-bc62-8d2948a108b7
+		summarizeBy: sum
+		sourceColumn: contratos
+
+		annotation SummarizationSetBy = Automatic
+
+	column valor_contratado
+		dataType: double
+		lineageTag: d8257409-0152-4dd6-a78f-fa445995581f
+		summarizeBy: sum
+		sourceColumn: valor_contratado
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column valor_atraso
+		dataType: double
+		lineageTag: 38740e60-cb81-4006-b4f9-5c6c3c1d3e25
+		summarizeBy: sum
+		sourceColumn: valor_atraso
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column valor_alongado
+		dataType: double
+		lineageTag: 3c29fad9-a0a4-4428-8042-a0a1a6c5e461
+		summarizeBy: sum
+		sourceColumn: valor_alongado
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition vw_quebra_credito = m
+		mode: import
+		source =
+				let
+				    Fonte = Csv.Document(File.Contents("C:\Users\Danilo\Desktop\projeto bi #1\dados\tratados\vw_quebra_credito.csv"),[Delimiter=";", Columns=8, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    #"Cabeçalhos Promovidos" = Table.PromoteHeaders(Fonte, [PromoteAllScalars=true]),
+				    #"Tipo Alterado" = Table.TransformColumnTypes(#"Cabeçalhos Promovidos",{{"ano_colheita", Int64.Type}, {"id_cultura", Int64.Type}, {"cd_programa", Int64.Type}, {"faixa", type text}, {"contratos", Int64.Type}, {"valor_contratado", type number}, {"valor_atraso", type number}, {"valor_alongado", type number}})
+				in
+				    #"Tipo Alterado"
+
+	annotation PBI_NavigationStepName = Navegação
+
+	annotation PBI_ResultType = Table
+

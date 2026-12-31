@@ -1,0 +1,6 @@
+﻿cd_seguro;seguro;situacao_seguro
+1;Proagro tradicional;Com seguro
+2;Proagro Mais;Com seguro
+3;Outro seguro;Com seguro
+9;Sem adesão a seguro;Sem seguro
+-1;Não informado;Não informado

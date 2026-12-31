@@ -1,0 +1,36 @@
+// Bem-vindo ao modo de exibição de consulta DAX! Saiba mais sobre consultas DAX em https://aka.ms/dax-queries.
+// Clique com o botão direito do mouse em tabelas, colunas ou medidas no painel de dados para acessar consultas rápidas ou peça ajuda ao Copilot para escrever DAX.
+DEFINE
+    MEASURE '_Medidas'[Custeio] = SUM(fato_custeio[valor_custeio])
+    MEASURE '_Medidas'[Custeio real] = SUM(fato_custeio[valor_custeio_real])
+    MEASURE '_Medidas'[Valor da produção] = SUM(fato_producao[valor_producao])
+    MEASURE '_Medidas'[Crédito por R$ 100] =
+        100 * DIVIDE(
+            CALCULATE([Custeio], dim_safra[comparavel] = "Sim"),
+            CALCULATE([Valor da produção], dim_safra[comparavel] = "Sim")
+        )
+    MEASURE '_Medidas'[% sem seguro] =
+        DIVIDE(CALCULATE([Custeio], dim_seguro[situacao_seguro] = "Sem seguro"), [Custeio])
+    MEASURE '_Medidas'[Rendimento (kg/ha)] =
+        DIVIDE(SUM(fato_producao[producao_t]) * 1000, SUM(fato_producao[area_colhida_ha]))
+    MEASURE '_Medidas'[% em atraso] =
+        DIVIDE(SUM(fato_situacao[valor_atraso]), SUM(fato_situacao[valor_contratado]))
+    MEASURE '_Medidas'[% alongado] =
+        DIVIDE(SUM(fato_situacao[valor_alongado]), SUM(fato_situacao[valor_contratado]))
+    MEASURE '_Medidas'[% alongado no município] =
+        DIVIDE(SUM(fato_situacao_municipio[valor_alongado]), SUM(fato_situacao_municipio[valor_contratado]))
+    MEASURE '_Medidas'[% em atraso por faixa] =
+        DIVIDE(SUM(vw_quebra_credito[valor_atraso]), SUM(vw_quebra_credito[valor_contratado]))
+    MEASURE '_Medidas'[% alongado por faixa] =
+        DIVIDE(SUM(vw_quebra_credito[valor_alongado]), SUM(vw_quebra_credito[valor_contratado]))
+
+EVALUATE
+    SUMMARIZECOLUMNS(
+        dim_safra[ano_colheita],
+        "Custeio (mi)", [Custeio] / 1000000,
+        "Crédito por R$ 100", [Crédito por R$ 100],
+        "% sem seguro", 100 * [% sem seguro],
+        "% em atraso", 100 * [% em atraso],
+        "% alongado", 100 * [% alongado]
+    )
+ORDER BY dim_safra[ano_colheita]

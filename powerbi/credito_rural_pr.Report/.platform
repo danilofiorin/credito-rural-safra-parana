@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "credito_rural_pr"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "62df4397-9bd5-442f-bbf8-7d6b81d6e32c"
+  }
+}

@@ -1,0 +1,42 @@
+table dim_seguro
+	lineageTag: 8d636ff8-bd50-4b4b-b201-b05e363421a9
+
+	column cd_seguro
+		dataType: int64
+		formatString: 0
+		lineageTag: e77592fb-6c77-47f8-9bf9-3beb328f3f3e
+		summarizeBy: none
+		sourceColumn: cd_seguro
+
+		annotation SummarizationSetBy = Automatic
+
+	column seguro
+		dataType: string
+		lineageTag: d30d5992-b542-4477-855c-5d8fdb637061
+		summarizeBy: none
+		sourceColumn: seguro
+
+		annotation SummarizationSetBy = Automatic
+
+	column situacao_seguro
+		dataType: string
+		lineageTag: f3a3f747-504f-4e24-b9dd-efc52068df9c
+		summarizeBy: none
+		sourceColumn: situacao_seguro
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_seguro = m
+		mode: import
+		source =
+				let
+				    Fonte = Csv.Document(File.Contents("C:\Users\Danilo\Desktop\projeto bi #1\dados\tratados\dim_seguro.csv"),[Delimiter=";", Columns=3, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    #"Cabeçalhos Promovidos" = Table.PromoteHeaders(Fonte, [PromoteAllScalars=true]),
+				    #"Tipo Alterado" = Table.TransformColumnTypes(#"Cabeçalhos Promovidos",{{"cd_seguro", Int64.Type}, {"seguro", type text}, {"situacao_seguro", type text}})
+				in
+				    #"Tipo Alterado"
+
+	annotation PBI_NavigationStepName = Navegação
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,120 @@
+table fato_situacao
+	lineageTag: 9e487e6c-56ea-4b2f-a648-f7b576f74aaa
+
+	column ano_colheita
+		dataType: int64
+		formatString: 0
+		lineageTag: 6e41d18c-80bb-4535-afa7-1139b809eca0
+		summarizeBy: none
+		sourceColumn: ano_colheita
+
+		annotation SummarizationSetBy = Automatic
+
+	column id_cultura
+		dataType: int64
+		formatString: 0
+		lineageTag: 22be8178-6e0a-424a-bbfb-a8785aeb381d
+		summarizeBy: none
+		sourceColumn: id_cultura
+
+		annotation SummarizationSetBy = Automatic
+
+	column cd_programa
+		dataType: int64
+		formatString: 0
+		lineageTag: 614454d5-cbdc-4652-9ecf-b6896f7b0ee3
+		summarizeBy: none
+		sourceColumn: cd_programa
+
+		annotation SummarizationSetBy = Automatic
+
+	column cd_seguro
+		dataType: int64
+		formatString: 0
+		lineageTag: 055ed068-ea80-487f-82ef-15b683888882
+		summarizeBy: none
+		sourceColumn: cd_seguro
+
+		annotation SummarizationSetBy = Automatic
+
+	column contratos
+		dataType: int64
+		formatString: 0
+		lineageTag: 956ac60f-5754-4054-80e5-3a5c47ce2b0f
+		summarizeBy: sum
+		sourceColumn: contratos
+
+		annotation SummarizationSetBy = Automatic
+
+	column valor_contratado
+		dataType: double
+		lineageTag: 23e1af78-237c-4a3a-9186-8f65d2ab8c1c
+		summarizeBy: sum
+		sourceColumn: valor_contratado
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column contratos_atraso
+		dataType: int64
+		formatString: 0
+		lineageTag: 2a961d34-74e7-43c0-8f12-e8c2b834f472
+		summarizeBy: sum
+		sourceColumn: contratos_atraso
+
+		annotation SummarizationSetBy = Automatic
+
+	column valor_atraso
+		dataType: double
+		lineageTag: d8bc4425-d436-43a1-b5e9-ced315fa78ac
+		summarizeBy: sum
+		sourceColumn: valor_atraso
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column valor_inadimplente
+		dataType: double
+		lineageTag: a09548ed-ed4c-4ac8-bab9-bfc6b562700f
+		summarizeBy: sum
+		sourceColumn: valor_inadimplente
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column contratos_alongados
+		dataType: int64
+		formatString: 0
+		lineageTag: 45663c9f-7b34-46ba-8be9-43db2cf297a0
+		summarizeBy: sum
+		sourceColumn: contratos_alongados
+
+		annotation SummarizationSetBy = Automatic
+
+	column valor_alongado
+		dataType: double
+		lineageTag: 9027600f-c376-42a6-93f0-c4ee3a47bb16
+		summarizeBy: sum
+		sourceColumn: valor_alongado
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition fato_situacao = m
+		mode: import
+		source =
+				let
+				    Fonte = Csv.Document(File.Contents("C:\Users\Danilo\Desktop\projeto bi #1\dados\tratados\fato_situacao.csv"),[Delimiter=";", Columns=11, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    #"Cabeçalhos Promovidos" = Table.PromoteHeaders(Fonte, [PromoteAllScalars=true]),
+				    #"Tipo Alterado" = Table.TransformColumnTypes(#"Cabeçalhos Promovidos",{{"ano_colheita", Int64.Type}, {"id_cultura", Int64.Type}, {"cd_programa", Int64.Type}, {"cd_seguro", Int64.Type}, {"contratos", Int64.Type}, {"valor_contratado", type number}, {"contratos_atraso", Int64.Type}, {"valor_atraso", type number}, {"valor_inadimplente", type number}, {"contratos_alongados", Int64.Type}, {"valor_alongado", type number}})
+				in
+				    #"Tipo Alterado"
+
+	annotation PBI_NavigationStepName = Navegação
+
+	annotation PBI_ResultType = Table
+

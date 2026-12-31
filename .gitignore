@@ -1,0 +1,19 @@
+# anotações pessoais
+PLANO.md
+sql/perguntas.sql
+
+# gerado pelos scripts 02 e 03
+dados/credito_rural.duckdb
+dados/credito_rural.duckdb.wal
+
+# contratos um a um: ficam só no seu computador
+dados/brutos/sicor_contratos_pr.parquet
+dados/tmp_microdados/
+
+__pycache__/
+.venv/
+~$*
+
+# arquivos locais do Power BI
+.pbi/
+painel.pdf
